@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-11-28T04:22:12.408Z",
+ "generatedAt": "2026-11-29T03:21:46.645Z",
  "days": {
+  "2026-11-29": [
+   {
+    "id": "2026-11-29-1",
+    "title": "Farewell",
+    "url": "https://github.com/p-e-w/heretic/issues/601",
+    "discussUrl": "https://news.ycombinator.com/item?id=50676672",
+    "source": "Hacker News",
+    "points": 1050,
+    "comments": 418,
+    "publishedAt": "2026-11-28T11:42:26Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-11-29-2",
+    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
+    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=50676390",
+    "source": "Hacker News",
+    "points": 931,
+    "comments": 360,
+    "publishedAt": "2026-11-28T10:37:40Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-11-29-3",
+    "title": "Silently degrading the model's capabilities is sabotage",
+    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+    "discussUrl": "https://news.ycombinator.com/item?id=50678901",
+    "source": "Hacker News",
+    "points": 695,
+    "comments": 284,
+    "publishedAt": "2026-11-28T15:55:54Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-11-29-4",
+    "title": "Moratorium",
+    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=50674452",
+    "source": "Hacker News",
+    "points": 565,
+    "comments": 380,
+    "publishedAt": "2026-11-28T03:49:21Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-11-29-5",
+    "title": "Moratorium",
+    "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=50680168",
+    "source": "Hacker News",
+    "points": 471,
+    "comments": 13,
+    "publishedAt": "2026-11-28T17:53:02Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-11-29-6",
+    "title": "Objections to .php application being published on ICANN site",
+    "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
+    "discussUrl": "https://lobste.rs/s/d0phlt/objections_php_application_being",
+    "source": "Lobsters",
+    "points": 58,
+    "comments": 17,
+    "publishedAt": "2026-11-27T12:16:09.126-06:00",
+    "category": "dev"
+   },
+   {
+    "id": "2026-11-29-8",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "discussUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "source": "Simon Willison",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-11-28T17:45:40+00:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-11-29-9",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50676752",
+    "source": "Hacker News",
+    "points": 275,
+    "comments": 89,
+    "publishedAt": "2026-11-28T11:57:04Z",
+    "category": "ai"
+   }
+  ],
   "2026-11-28": [
    {
     "id": "2026-11-28-1",
@@ -1125,85 +1215,6 @@
     "comments": 109,
     "publishedAt": "2026-11-15T13:44:16Z",
     "category": "dev"
-   }
-  ],
-  "2026-11-15": [
-   {
-    "id": "2026-11-15-1",
-    "title": "Nvidia allegedly engineered scarcity by funding AI startups to buy its GPUs",
-    "url": "https://www.techpowerup.com/354814/nvidia-allegedly-engineered-scarcity-by-funding-ai-startups-to-buy-its-gpus",
-    "discussUrl": "https://news.ycombinator.com/item?id=50493251",
-    "source": "Hacker News",
-    "points": 1036,
-    "comments": 621,
-    "publishedAt": "2026-11-14T02:52:59Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-15-2",
-    "title": "Ggml v1.0.0",
-    "url": "https://github.com/ggml-org/ggml/releases/tag/v1.0.0",
-    "discussUrl": "https://news.ycombinator.com/item?id=50493062",
-    "source": "Hacker News",
-    "points": 399,
-    "comments": 67,
-    "publishedAt": "2026-11-14T02:28:29Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-15-3",
-    "title": "Nvidia director sold nearly $1B in stock weeks before the Jensen Huang scandal",
-    "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-director-sold-nearly-1b-160000846.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50492993",
-    "source": "Hacker News",
-    "points": 215,
-    "comments": 52,
-    "publishedAt": "2026-11-14T02:21:36Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-15-4",
-    "title": "PyPI's redesigned project pages with clearer security signals are now live",
-    "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50497892",
-    "source": "Hacker News",
-    "points": 206,
-    "comments": 93,
-    "publishedAt": "2026-11-14T15:40:52Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-15-5",
-    "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-    "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50501631",
-    "source": "Hacker News",
-    "points": 200,
-    "comments": 113,
-    "publishedAt": "2026-11-14T22:26:30Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-15-7",
-    "title": "Show HN: DeepSeek V3 in ~200 lines of pure Jax",
-    "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-    "discussUrl": "https://news.ycombinator.com/item?id=50497589",
-    "source": "Hacker News",
-    "points": 179,
-    "comments": 9,
-    "publishedAt": "2026-11-14T15:04:15Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-15-9",
-    "title": "Congrats to the Hacktoberfest Open-Source AI Challenge Week 4: Ghost in the Machine Winners!",
-    "url": "https://dev.to/devteam/congrats-to-the-hacktoberfest-open-source-ai-challenge-week-4-ghost-in-the-machine-winners-nok",
-    "discussUrl": "https://dev.to/devteam/congrats-to-the-hacktoberfest-open-source-ai-challenge-week-4-ghost-in-the-machine-winners-nok",
-    "source": "dev.to",
-    "points": 84,
-    "comments": 36,
-    "publishedAt": "2026-11-13T15:56:26Z",
-    "category": "ai"
    }
   ]
  }
