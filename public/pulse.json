@@ -1,6 +1,30 @@
 {
   "weeks": [
     {
+      "weekOf": "2026-11-29",
+      "generatedAt": "2026-11-29T13:00:00.000Z",
+      "counts": { "leetcode": 49, "reddit": 0, "web": 0 },
+      "headline": "Amazon SDE-2 reports keep citing an OA plus about 4 rounds with DSA, LLD, HLD and Leadership Principles, and AI-assisted coding appears in intern OAs. Too few frontend/FDE reports to draw conclusions.",
+      "companies": [
+        {
+          "company": "Amazon",
+          "reports": 4,
+          "roles": ["swe"],
+          "loop": "SDE-2 posts describe an OA then about four rounds covering DSA, low-level design, high-level design and Leadership Principles. Intern OAs mix a timed DSA section with an AI-assisted coding section.",
+          "changes": ["LLD and HLD both asked for SDE-2 (2 of 4 posts)"],
+          "questions": ["Graph problems", "Low-level design", "High-level design", "Leadership Principles stories"],
+          "prep": "Keep a bank of LP stories and practise one LLD and one HLD problem per week alongside DSA.",
+          "confidence": "medium",
+          "citations": [
+            "https://leetcode.com/discuss/post/8624935/amazon-sde-2-l5-india-oa-4-interview-rou-rqhy/",
+            "https://leetcode.com/discuss/post/8624146/my-amazon-sde-2-interview-experience-hyd-9qxr/",
+            "https://leetcode.com/discuss/post/8624274/amazon-sde-intern-2027-interview-experie-yb5k/",
+            "https://leetcode.com/discuss/post/8618120/amazon-sde-ii-full-loop-interview-experi-ma7g/"
+          ]
+        }
+      ]
+    },
+    {
       "weekOf": "2026-11-22",
       "generatedAt": "2026-11-22T13:00:00.000Z",
       "counts": { "leetcode": 49, "reddit": 0, "web": 0 },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-09T13:00:00.000Z",
+  "generatedAt": "2026-11-29T13:00:00.000Z",
   "items": [
     {
       "id": "2026-11-09-google-ai-assisted-coding",
@@ -11,6 +11,19 @@
       "why": "Business Insider reported Google lets candidates use Gemini in a code comprehension round and scores AI fluency and debugging. Practise reading and fixing unfamiliar code with an AI assistant.",
       "url": "https://finance.yahoo.com/sectors/technology/articles/asking-kid-math-test-without-151500986.html",
       "sources": ["https://finance.yahoo.com/sectors/technology/articles/asking-kid-math-test-without-151500986.html"]
+    },
+    {
+      "id": "2026-11-29-patterns-dev-compound",
+      "date": "2026-11-29",
+      "kind": "outdated",
+      "priority": "should",
+      "area": "fe",
+      "title": "patterns.dev compound pattern link no longer resolves on www host",
+      "why": "The www.patterns.dev host no longer resolves; the same page is served at patterns.dev.",
+      "url": "https://patterns.dev/react/compound-pattern",
+      "sources": ["https://patterns.dev/react/compound-pattern"],
+      "target": "url:https://www.patterns.dev/react/compound-pattern",
+      "replacementUrl": "https://patterns.dev/react/compound-pattern"
     }
   ]
 }
