@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-11-29T03:21:46.645Z",
+ "generatedAt": "2026-11-30T03:48:18.064Z",
  "days": {
+  "2026-11-30": [
+   {
+    "id": "2026-11-30-1",
+    "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+    "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+    "discussUrl": "https://news.ycombinator.com/item?id=50686688",
+    "source": "Hacker News",
+    "points": 617,
+    "comments": 299,
+    "publishedAt": "2026-11-29T10:46:31Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-11-30-2",
+    "title": "Google account banned due to Gemini usage?",
+    "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+    "discussUrl": "https://news.ycombinator.com/item?id=50687973",
+    "source": "Hacker News",
+    "points": 562,
+    "comments": 365,
+    "publishedAt": "2026-11-29T14:01:07Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-11-30-3",
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "discussUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "source": "Simon Willison",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-11-28T17:45:40+00:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-11-30-4",
+    "title": "Your family should have a shared two-factor authentication code",
+    "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50687538",
+    "source": "Hacker News",
+    "points": 357,
+    "comments": 123,
+    "publishedAt": "2026-11-29T13:02:00Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-11-30-5",
+    "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+    "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50689389",
+    "source": "Hacker News",
+    "points": 316,
+    "comments": 85,
+    "publishedAt": "2026-11-29T16:24:27Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-11-30-6",
+    "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+    "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+    "discussUrl": "https://news.ycombinator.com/item?id=50691466",
+    "source": "Hacker News",
+    "points": 297,
+    "comments": 237,
+    "publishedAt": "2026-11-29T19:54:02Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-11-30-8",
+    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+    "discussUrl": "https://news.ycombinator.com/item?id=50690043",
+    "source": "Hacker News",
+    "points": 206,
+    "comments": 101,
+    "publishedAt": "2026-11-29T17:26:09Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-11-30-9",
+    "title": "Borland's DOS compilers, rebuilt from their own binaries",
+    "url": "https://github.com/abedegno/borland-reborn",
+    "discussUrl": "https://news.ycombinator.com/item?id=50687448",
+    "source": "Hacker News",
+    "points": 205,
+    "comments": 80,
+    "publishedAt": "2026-11-29T12:51:39Z",
+    "category": "dev"
+   }
+  ],
   "2026-11-29": [
    {
     "id": "2026-11-29-1",
@@ -1147,74 +1237,6 @@
     "comments": 13,
     "publishedAt": "2026-11-15T19:51:04Z",
     "category": "ai"
-   }
-  ],
-  "2026-11-16": [
-   {
-    "id": "2026-11-16-1",
-    "title": "All AI-generated code should be Open Source",
-    "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50507303",
-    "source": "Hacker News",
-    "points": 1097,
-    "comments": 597,
-    "publishedAt": "2026-11-15T14:46:58Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-16-2",
-    "title": "Lutnick Pushed to Weaken Chip Rules That Overlap with His Family Business",
-    "url": "https://www.nytimes.com/2026/11/15/us/politics/lutnick-pushed-to-weaken-chip-rules-that-overlap-with-his-family-business.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50506180",
-    "source": "Hacker News",
-    "points": 466,
-    "comments": 211,
-    "publishedAt": "2026-11-15T11:40:51Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-16-3",
-    "title": "Microsoft 365 outage leads to chlorine gas poisoning of 15 hotel guests",
-    "url": "https://www1.wdr.de/nrw/rheinland/rhein-erft-kreis/technischer-defekt-chlor-phantasialand-100.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50509411",
-    "source": "Hacker News",
-    "points": 407,
-    "comments": 187,
-    "publishedAt": "2026-11-15T18:36:10Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-16-4",
-    "title": "cursor:pointer on buttons",
-    "url": "https://blog.kizu.dev/cursors/",
-    "discussUrl": "https://lobste.rs/s/h8tghc/cursor_pointer_on_buttons",
-    "source": "Lobsters",
-    "points": 29,
-    "comments": 12,
-    "publishedAt": "2026-11-15T03:15:40.744-06:00",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-16-5",
-    "title": "Understanding Positional Embeddings in Modern LLMs",
-    "url": "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings",
-    "discussUrl": "https://news.ycombinator.com/item?id=50506376",
-    "source": "Hacker News",
-    "points": 207,
-    "comments": 27,
-    "publishedAt": "2026-11-15T12:14:06Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-16-6",
-    "title": "Things That Turbo Pascal Is Smaller Than (2011)",
-    "url": "https://prog21.dadgum.com/116.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50506894",
-    "source": "Hacker News",
-    "points": 206,
-    "comments": 109,
-    "publishedAt": "2026-11-15T13:44:16Z",
-    "category": "dev"
    }
   ]
  }
