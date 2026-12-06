@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-05T03:55:25.135Z",
+ "generatedAt": "2026-12-06T03:35:16.210Z",
  "days": {
+  "2026-12-06": [
+   {
+    "id": "2026-12-06-1",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "discussUrl": "https://news.ycombinator.com/item?id=50775641",
+    "source": "Hacker News",
+    "points": 957,
+    "comments": 686,
+    "publishedAt": "2026-12-05T17:22:31Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-06-2",
+    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+    "discussUrl": "https://news.ycombinator.com/item?id=50772977",
+    "source": "Hacker News",
+    "points": 570,
+    "comments": 291,
+    "publishedAt": "2026-12-05T12:51:07Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-06-3",
+    "title": "FreeHand",
+    "url": "https://microsoft.github.io/FreeHand/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50770612",
+    "source": "Hacker News",
+    "points": 396,
+    "comments": 186,
+    "publishedAt": "2026-12-05T05:29:40Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-06-4",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "url": "https://mistral.ai/products/vibe/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50774578",
+    "source": "Hacker News",
+    "points": 345,
+    "comments": 121,
+    "publishedAt": "2026-12-05T15:38:36Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-06-5",
+    "title": "Anthropic is not living up to its ideals",
+    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+    "discussUrl": "https://news.ycombinator.com/item?id=50777628",
+    "source": "Hacker News",
+    "points": 316,
+    "comments": 213,
+    "publishedAt": "2026-12-05T20:43:01Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-06-6",
+    "title": "Why not rewrite ESLint in Rust?",
+    "url": "https://github.com/eslint/eslint/discussions/21626",
+    "discussUrl": "https://news.ycombinator.com/item?id=50773224",
+    "source": "Hacker News",
+    "points": 245,
+    "comments": 221,
+    "publishedAt": "2026-12-05T13:19:55Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-06-7",
+    "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
+    "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+    "discussUrl": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+    "source": "dev.to",
+    "points": 106,
+    "comments": 96,
+    "publishedAt": "2026-12-04T11:36:26Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-06-8",
+    "title": "What broke when I enabled PQC for Git and SSH",
+    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+    "discussUrl": "https://news.ycombinator.com/item?id=50770294",
+    "source": "Hacker News",
+    "points": 206,
+    "comments": 78,
+    "publishedAt": "2026-12-05T04:34:53Z",
+    "category": "dev"
+   }
+  ],
   "2026-12-05": [
    {
     "id": "2026-12-05-1",
@@ -1147,96 +1237,6 @@
     "comments": 14,
     "publishedAt": "2026-11-21T11:49:40Z",
     "category": "ai"
-   }
-  ],
-  "2026-11-21": [
-   {
-    "id": "2026-11-21-1",
-    "title": "Inkling 2 Mini",
-    "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50581260",
-    "source": "Hacker News",
-    "points": 764,
-    "comments": 129,
-    "publishedAt": "2026-11-20T20:12:19Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-21-2",
-    "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
-    "url": "https://architectlabs.com/blog/frostbite",
-    "discussUrl": "https://news.ycombinator.com/item?id=50572503",
-    "source": "Hacker News",
-    "points": 632,
-    "comments": 328,
-    "publishedAt": "2026-11-20T10:01:41Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-21-3",
-    "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
-    "url": "https://signal.org/blog/protecting-your-privacy/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50572348",
-    "source": "Hacker News",
-    "points": 525,
-    "comments": 310,
-    "publishedAt": "2026-11-20T09:42:16Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-21-4",
-    "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
-    "url": "https://huggingface.co/papers/2611.26444",
-    "discussUrl": "https://huggingface.co/papers/2611.26444",
-    "source": "HF Papers",
-    "points": 46,
-    "comments": 3,
-    "publishedAt": "2026-11-18T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-11-21-5",
-    "title": "Probing the \"Conscious\" Mind: Selective Access and Global Workspace in Vision-Language Models",
-    "url": "https://huggingface.co/papers/2611.26590",
-    "discussUrl": "https://huggingface.co/papers/2611.26590",
-    "source": "HF Papers",
-    "points": 41,
-    "comments": 2,
-    "publishedAt": "2026-11-18T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-11-21-6",
-    "title": "PostgreSQL 19",
-    "url": "https://www.postgresql.org/docs/release/19.0/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50569890",
-    "source": "Hacker News",
-    "points": 380,
-    "comments": 28,
-    "publishedAt": "2026-11-20T03:45:45Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-21-7",
-    "title": "Why there are still no non-WebKit browsers on iOS",
-    "url": "https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50575644",
-    "source": "Hacker News",
-    "points": 334,
-    "comments": 199,
-    "publishedAt": "2026-11-20T15:03:31Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-21-8",
-    "title": "We promoted developers into architects without informing them",
-    "url": "https://manidoraisamy.com/developer-to-architect.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50579331",
-    "source": "Hacker News",
-    "points": 331,
-    "comments": 195,
-    "publishedAt": "2026-11-20T18:17:51Z",
-    "category": "dev"
    }
   ]
  }
