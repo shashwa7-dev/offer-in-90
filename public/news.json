@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-07T03:50:38.653Z",
+ "generatedAt": "2026-12-08T07:55:34.842Z",
  "days": {
+  "2026-12-08": [
+   {
+    "id": "2026-12-08-1",
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "url": "https://huggingface.co/papers/2612.11222",
+    "discussUrl": "https://huggingface.co/papers/2612.11222",
+    "source": "HF Papers",
+    "points": 74,
+    "comments": 1,
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-08-2",
+    "title": "Materia-UI: A Final Fantasy VII UI component library",
+    "url": "https://www.materia-ui.com/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50795676",
+    "source": "Hacker News",
+    "points": 731,
+    "comments": 147,
+    "publishedAt": "2026-12-07T14:32:15Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-08-3",
+    "title": "Critical Vulnerability Chain in TeamViewer Clients",
+    "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50793983",
+    "source": "Hacker News",
+    "points": 550,
+    "comments": 148,
+    "publishedAt": "2026-12-07T11:35:17Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-08-4",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "discussUrl": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "source": "Simon Willison",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-07T21:46:56+00:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-08-5",
+    "title": "Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)",
+    "url": "https://wasmdroid.dev/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50792971",
+    "source": "Hacker News",
+    "points": 316,
+    "comments": 68,
+    "publishedAt": "2026-12-07T09:06:27Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-08-6",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "discussUrl": "https://news.ycombinator.com/item?id=50796504",
+    "source": "Hacker News",
+    "points": 309,
+    "comments": 277,
+    "publishedAt": "2026-12-07T15:39:06Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-08-7",
+    "title": "Little Snitch 7 is available",
+    "url": "https://www.obdev.at/products/littlesnitch/index.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=50797207",
+    "source": "Hacker News",
+    "points": 230,
+    "comments": 122,
+    "publishedAt": "2026-12-07T16:35:15Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-08-11",
+    "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+    "url": "https://huggingface.co/papers/2612.11007",
+    "discussUrl": "https://huggingface.co/papers/2612.11007",
+    "source": "HF Papers",
+    "points": 20,
+    "comments": 1,
+    "publishedAt": "2026-12-06T19:00:00.000Z",
+    "category": "research"
+   }
+  ],
   "2026-12-07": [
    {
     "id": "2026-12-07-1",
@@ -1136,96 +1226,6 @@
     "comments": 1,
     "publishedAt": "2026-11-22T19:00:00.000Z",
     "category": "research"
-   }
-  ],
-  "2026-11-23": [
-   {
-    "id": "2026-11-23-1",
-    "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced",
-    "url": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
-    "discussUrl": "https://lobste.rs/s/32rhzb/researcher_plants_2m_canaries_into_ai",
-    "source": "Lobsters",
-    "points": 114,
-    "comments": 17,
-    "publishedAt": "2026-11-21T20:03:46.531-06:00",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-23-2",
-    "title": "87% of the Anthropic power will come from gas and 11% from coal in 2028",
-    "url": "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50597612",
-    "source": "Hacker News",
-    "points": 907,
-    "comments": 907,
-    "publishedAt": "2026-11-22T08:57:34Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-23-3",
-    "title": "Perplexity and Intelligence",
-    "url": "https://openai.com/index/perplexity-and-intelligence/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50601525",
-    "source": "Hacker News",
-    "points": 510,
-    "comments": 350,
-    "publishedAt": "2026-11-22T17:06:27Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-23-4",
-    "title": "GitHub Actions accepts invalid YAML",
-    "url": "https://yossarian.net/til/post/github-actions-accepts-invalid-yaml/",
-    "discussUrl": "https://lobste.rs/s/leqwqu/github_actions_accepts_invalid_yaml",
-    "source": "Lobsters",
-    "points": 38,
-    "comments": 4,
-    "publishedAt": "2026-11-22T15:49:18.929-06:00",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-23-5",
-    "title": "A Beginner's Guide to Local AI with Inkling, Qwen, and Unsloth",
-    "url": "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth",
-    "discussUrl": "https://news.ycombinator.com/item?id=50603845",
-    "source": "Hacker News",
-    "points": 282,
-    "comments": 123,
-    "publishedAt": "2026-11-22T21:01:16Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-23-7",
-    "title": "Fast-Anything: Don't rewrite it in Rust. Rewrite the 5% that's slow",
-    "url": "https://github.com/EL4CTEO/fast-anything",
-    "discussUrl": "https://news.ycombinator.com/item?id=50596155",
-    "source": "Hacker News",
-    "points": 180,
-    "comments": 153,
-    "publishedAt": "2026-11-22T04:10:09Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-23-9",
-    "title": "Europe weakens chemical rules as science links them to 'lifestyle diseases'",
-    "url": "https://www.lemonde.fr/en/opinion/article/2026/11/22/as-science-increasingly-shows-the-role-chemical-substances-play-in-lifestyle-diseases-europe-weakens-its-regulations_6786595_23.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50600677",
-    "source": "Hacker News",
-    "points": 160,
-    "comments": 135,
-    "publishedAt": "2026-11-22T15:42:40Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-23-10",
-    "title": "I turned my GitHub contribution graph into a Bloomberg-style trading terminal",
-    "url": "https://dev.to/necoz/i-turned-my-github-contribution-graph-into-a-bloomberg-style-trading-terminal-31eh",
-    "discussUrl": "https://dev.to/necoz/i-turned-my-github-contribution-graph-into-a-bloomberg-style-trading-terminal-31eh",
-    "source": "dev.to",
-    "points": 47,
-    "comments": 11,
-    "publishedAt": "2026-11-22T13:01:22Z",
-    "category": "dev"
    }
   ]
  }
