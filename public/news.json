@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-09T07:15:14.985Z",
+ "generatedAt": "2026-12-10T10:54:38.285Z",
  "days": {
+  "2026-12-10": [
+   {
+    "id": "2026-12-10-1",
+    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+    "url": "https://huggingface.co/papers/2612.13820",
+    "discussUrl": "https://huggingface.co/papers/2612.13820",
+    "source": "HF Papers",
+    "points": 109,
+    "comments": 2,
+    "publishedAt": "2026-12-07T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-10-2",
+    "title": "Why are we taking AI executives seriously?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
+    "discussUrl": "https://news.ycombinator.com/item?id=50822944",
+    "source": "Hacker News",
+    "points": 803,
+    "comments": 745,
+    "publishedAt": "2026-12-09T14:23:33Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-10-3",
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "url": "https://weightspacelabs.ai/theta/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50823377",
+    "source": "Hacker News",
+    "points": 555,
+    "comments": 180,
+    "publishedAt": "2026-12-09T14:59:58Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-10-4",
+    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+    "url": "https://huggingface.co/papers/2612.15097",
+    "discussUrl": "https://huggingface.co/papers/2612.15097",
+    "source": "HF Papers",
+    "points": 43,
+    "comments": 1,
+    "publishedAt": "2026-12-08T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-10-5",
+    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+    "discussUrl": "https://news.ycombinator.com/item?id=50826435",
+    "source": "Hacker News",
+    "points": 423,
+    "comments": 142,
+    "publishedAt": "2026-12-09T18:24:12Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-10-6",
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "discussUrl": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "source": "Simon Willison",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-09T04:01:29+00:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-10-8",
+    "title": "Run iOS 27 as an App on Android",
+    "url": "https://github.com/tiann/iDroid",
+    "discussUrl": "https://news.ycombinator.com/item?id=50833569",
+    "source": "Hacker News",
+    "points": 296,
+    "comments": 112,
+    "publishedAt": "2026-12-10T04:39:10Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-10-12",
+    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+    "discussUrl": "https://news.ycombinator.com/item?id=50831882",
+    "source": "Hacker News",
+    "points": 182,
+    "comments": 39,
+    "publishedAt": "2026-12-10T01:10:32Z",
+    "category": "dev"
+   }
+  ],
   "2026-12-09": [
    {
     "id": "2026-12-09-1",
@@ -1135,96 +1225,6 @@
     "points": 41,
     "comments": 0,
     "publishedAt": "2026-11-25T08:31:31.655-06:00",
-    "category": "dev"
-   }
-  ],
-  "2026-11-25": [
-   {
-    "id": "2026-11-25-1",
-    "title": "LLM agents work for their parent companies, not for you",
-    "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50627340",
-    "source": "Hacker News",
-    "points": 950,
-    "comments": 393,
-    "publishedAt": "2026-11-24T12:40:15Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-25-2",
-    "title": "Three LLM inflection points in twelve months",
-    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-    "discussUrl": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-    "source": "Simon Willison",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-24T23:02:07+00:00",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-25-3",
-    "title": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
-    "url": "https://huggingface.co/papers/2611.31358",
-    "discussUrl": "https://huggingface.co/papers/2611.31358",
-    "source": "HF Papers",
-    "points": 37,
-    "comments": 1,
-    "publishedAt": "2026-11-22T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-11-25-4",
-    "title": "Quad9 pulled their DNS service from France",
-    "url": "https://quad9.net/news/blog/quad9-service-deactivation-in-france/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50625384",
-    "source": "Hacker News",
-    "points": 369,
-    "comments": 226,
-    "publishedAt": "2026-11-24T08:33:14Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-25-5",
-    "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-    "discussUrl": "https://news.ycombinator.com/item?id=50637220",
-    "source": "Hacker News",
-    "points": 330,
-    "comments": 150,
-    "publishedAt": "2026-11-25T01:19:26Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-25-6",
-    "title": "Tidal bans AI-generated music",
-    "url": "https://variety.com/2026/music/news/tidal-bans-ai-generated-music-1236956924/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50630309",
-    "source": "Hacker News",
-    "points": 320,
-    "comments": 308,
-    "publishedAt": "2026-11-24T16:12:38Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-25-7",
-    "title": "Jetty Pro",
-    "url": "http://hypercritical.co/2026/11/23/jetty-pro",
-    "discussUrl": "https://news.ycombinator.com/item?id=50630462",
-    "source": "Hacker News",
-    "points": 288,
-    "comments": 132,
-    "publishedAt": "2026-11-24T16:23:02Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-25-9",
-    "title": "Microsoft declares 'Code Red' after historic outage, internal memos show",
-    "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50631157",
-    "source": "Hacker News",
-    "points": 233,
-    "comments": 216,
-    "publishedAt": "2026-11-24T17:07:41Z",
     "category": "dev"
    }
   ]
