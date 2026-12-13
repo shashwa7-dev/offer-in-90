@@ -1,6 +1,48 @@
 {
   "weeks": [
     {
+      "weekOf": "2026-12-13",
+      "generatedAt": "2026-12-13T13:00:00.000Z",
+      "counts": { "leetcode": 49, "reddit": 0, "web": 0 },
+      "headline": "Amazon candidates keep reporting AI-assisted coding in online assessments and, in one post, in the first DSA round. Google posts mention long team matching and an FDE DSA round, but evidence is thin.",
+      "companies": [
+        {
+          "company": "Amazon",
+          "reports": 4,
+          "roles": ["swe"],
+          "loop": "Posts describe an OA with coding, a work simulation and an AI-assisted component, then about four interviews (DSA, design, Leadership Principles).",
+          "changes": [
+            "AI-assistant or AI-debugging coding in the OA (3 of 4 posts)",
+            "One post says the first DSA round is now AI-assisted (1 post)"
+          ],
+          "questions": ["AI-assisted debugging in a repo", "Work simulation", "Leadership Principles stories", "DSA, LLD and HLD rounds"],
+          "prep": "Practice reading unfamiliar code and directing an AI assistant while still explaining your approach; keep LP stories ready.",
+          "confidence": "medium",
+          "citations": [
+            "https://leetcode.com/discuss/post/8643402/amazon-sde-oa-ai-coding-assistant-in-a-r-gwqm/",
+            "https://leetcode.com/discuss/post/8635227/amazon-sde-1-oa-experience-coding-challe-l8ck/",
+            "https://leetcode.com/discuss/post/8641976/need-help-amazon-1st-round-dsa-is-now-ai-7okv/",
+            "https://leetcode.com/discuss/post/8633808/amazon-interview-experience-sde2-l5-indi-n5yf/"
+          ]
+        },
+        {
+          "company": "Google",
+          "reports": 3,
+          "roles": ["swe", "fde"],
+          "loop": "Posts mention a screen, three coding rounds plus Googleyness, in-person onsites, and a Google FDE technical round focused on DSA.",
+          "changes": ["Team matching dragging on for months (1 post, with replies from others)"],
+          "questions": ["DSA coding rounds", "Googleyness", "FDE DSA round"],
+          "prep": "Keep DSA fundamentals sharp for FDE loops and expect the process to take longer than the interviews.",
+          "confidence": "medium",
+          "citations": [
+            "https://leetcode.com/discuss/post/8638282/google-india-interview-experience-35-yoe-9hj4/",
+            "https://leetcode.com/discuss/post/8640649/google-fde-technical-round-dsa-by-amxn17-nnix/",
+            "https://leetcode.com/discuss/post/8631172/anyone-else-stuck-in-googles-team-matchi-6ss3/"
+          ]
+        }
+      ]
+    },
+    {
       "weekOf": "2026-11-29",
       "generatedAt": "2026-11-29T13:00:00.000Z",
       "counts": { "leetcode": 49, "reddit": 0, "web": 0 },
