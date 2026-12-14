@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-13T09:50:07.847Z",
+ "generatedAt": "2026-12-14T10:18:22.326Z",
  "days": {
+  "2026-12-14": [
+   {
+    "id": "2026-12-14-1",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "discussUrl": "https://news.ycombinator.com/item?id=50879862",
+    "source": "Hacker News",
+    "points": 410,
+    "comments": 261,
+    "publishedAt": "2026-12-13T19:06:06Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-14-2",
+    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "discussUrl": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+    "source": "Simon Willison",
+    "points": 0,
+    "comments": 0,
+    "publishedAt": "2026-12-13T22:16:51+00:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-14-3",
+    "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+    "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+    "discussUrl": "https://news.ycombinator.com/item?id=50876782",
+    "source": "Hacker News",
+    "points": 301,
+    "comments": 42,
+    "publishedAt": "2026-12-13T14:26:20Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-14-4",
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "discussUrl": "https://news.ycombinator.com/item?id=50883369",
+    "source": "Hacker News",
+    "points": 295,
+    "comments": 100,
+    "publishedAt": "2026-12-14T00:31:21Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-14-5",
+    "title": "Global Azure Outage",
+    "url": "https://azure.status.microsoft/en-us/status",
+    "discussUrl": "https://news.ycombinator.com/item?id=50880412",
+    "source": "Hacker News",
+    "points": 251,
+    "comments": 58,
+    "publishedAt": "2026-12-13T19:57:19Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-14-6",
+    "title": "Native macOS on OnePlus Pad 2 Pro",
+    "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+    "discussUrl": "https://news.ycombinator.com/item?id=50881180",
+    "source": "Hacker News",
+    "points": 193,
+    "comments": 83,
+    "publishedAt": "2026-12-13T21:00:41Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-14-8",
+    "title": "A Language For Nobody",
+    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+    "discussUrl": "https://lobste.rs/s/byrvks/language_for_nobody",
+    "source": "Lobsters",
+    "points": 16,
+    "comments": 2,
+    "publishedAt": "2026-12-14T00:21:04.264-06:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-14-10",
+    "title": "Our Product Hunt Demo Took Blender, Claude, Four Laptops and a Farm of Strangers",
+    "url": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+    "discussUrl": "https://dev.to/lovestaco/our-product-hunt-demo-took-blender-claude-four-laptops-and-a-farm-of-strangers-2j30",
+    "source": "dev.to",
+    "points": 44,
+    "comments": 4,
+    "publishedAt": "2026-12-13T14:02:59Z",
+    "category": "ai"
+   }
+  ],
   "2026-12-13": [
    {
     "id": "2026-12-13-1",
@@ -1114,96 +1204,6 @@
     "comments": 80,
     "publishedAt": "2026-11-29T12:51:39Z",
     "category": "dev"
-   }
-  ],
-  "2026-11-29": [
-   {
-    "id": "2026-11-29-1",
-    "title": "Farewell",
-    "url": "https://github.com/p-e-w/heretic/issues/601",
-    "discussUrl": "https://news.ycombinator.com/item?id=50676672",
-    "source": "Hacker News",
-    "points": 1050,
-    "comments": 418,
-    "publishedAt": "2026-11-28T11:42:26Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-29-2",
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50676390",
-    "source": "Hacker News",
-    "points": 931,
-    "comments": 360,
-    "publishedAt": "2026-11-28T10:37:40Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-29-3",
-    "title": "Silently degrading the model's capabilities is sabotage",
-    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "discussUrl": "https://news.ycombinator.com/item?id=50678901",
-    "source": "Hacker News",
-    "points": 695,
-    "comments": 284,
-    "publishedAt": "2026-11-28T15:55:54Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-29-4",
-    "title": "Moratorium",
-    "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50674452",
-    "source": "Hacker News",
-    "points": 565,
-    "comments": 380,
-    "publishedAt": "2026-11-28T03:49:21Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-29-5",
-    "title": "Moratorium",
-    "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50680168",
-    "source": "Hacker News",
-    "points": 471,
-    "comments": 13,
-    "publishedAt": "2026-11-28T17:53:02Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-29-6",
-    "title": "Objections to .php application being published on ICANN site",
-    "url": "https://pub.roddie.digital/3n3aavxi6hc2g",
-    "discussUrl": "https://lobste.rs/s/d0phlt/objections_php_application_being",
-    "source": "Lobsters",
-    "points": 58,
-    "comments": 17,
-    "publishedAt": "2026-11-27T12:16:09.126-06:00",
-    "category": "dev"
-   },
-   {
-    "id": "2026-11-29-8",
-    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "discussUrl": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "source": "Simon Willison",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-11-28T17:45:40+00:00",
-    "category": "ai"
-   },
-   {
-    "id": "2026-11-29-9",
-    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-    "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50676752",
-    "source": "Hacker News",
-    "points": 275,
-    "comments": 89,
-    "publishedAt": "2026-11-28T11:57:04Z",
-    "category": "ai"
    }
   ]
  }
