@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-18T01:50:30.650Z",
+ "generatedAt": "2026-12-19T01:45:20.974Z",
  "days": {
+  "2026-12-19": [
+   {
+    "id": "2026-12-19-1",
+    "title": "Magnolia, a free post-quantum CA operated in Europe",
+    "url": "https://blog.magnolia-ca.eu/hello/",
+    "discussUrl": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated",
+    "source": "Lobsters",
+    "points": 199,
+    "comments": 25,
+    "publishedAt": "2026-12-17T14:21:14.363-06:00",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-19-2",
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50955002",
+    "source": "Hacker News",
+    "points": 874,
+    "comments": 277,
+    "publishedAt": "2026-12-18T18:06:01Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-19-3",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "discussUrl": "https://huggingface.co/papers/2612.28817",
+    "source": "HF Papers",
+    "points": 69,
+    "comments": 1,
+    "publishedAt": "2026-12-17T09:40:56.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-19-4",
+    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+    "url": "https://github.com/jonathanmuller/NoModem",
+    "discussUrl": "https://news.ycombinator.com/item?id=50947421",
+    "source": "Hacker News",
+    "points": 663,
+    "comments": 178,
+    "publishedAt": "2026-12-18T05:40:48Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-19-5",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50953587",
+    "source": "Hacker News",
+    "points": 613,
+    "comments": 486,
+    "publishedAt": "2026-12-18T16:33:12Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-19-6",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "discussUrl": "https://huggingface.co/papers/2612.29160",
+    "source": "HF Papers",
+    "points": 61,
+    "comments": 1,
+    "publishedAt": "2026-12-17T12:08:15.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-19-7",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "discussUrl": "https://news.ycombinator.com/item?id=50953345",
+    "source": "Hacker News",
+    "points": 574,
+    "comments": 356,
+    "publishedAt": "2026-12-18T16:15:01Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-19-8",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "discussUrl": "https://news.ycombinator.com/item?id=50948647",
+    "source": "Hacker News",
+    "points": 483,
+    "comments": 175,
+    "publishedAt": "2026-12-18T08:44:07Z",
+    "category": "ai"
+   }
+  ],
   "2026-12-18": [
    {
     "id": "2026-12-18-1",
@@ -1113,96 +1203,6 @@
     "points": 206,
     "comments": 78,
     "publishedAt": "2026-12-05T04:34:53Z",
-    "category": "dev"
-   }
-  ],
-  "2026-12-05": [
-   {
-    "id": "2026-12-05-1",
-    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-    "url": "https://an.dywa.ng/ecc.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50762585",
-    "source": "Hacker News",
-    "points": 807,
-    "comments": 569,
-    "publishedAt": "2026-12-04T16:00:11Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-05-2",
-    "title": "Agentic Geometric Perception",
-    "url": "https://huggingface.co/papers/2612.06322",
-    "discussUrl": "https://huggingface.co/papers/2612.06322",
-    "source": "HF Papers",
-    "points": 69,
-    "comments": 2,
-    "publishedAt": "2026-12-02T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-05-3",
-    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50760520",
-    "source": "Hacker News",
-    "points": 581,
-    "comments": 323,
-    "publishedAt": "2026-12-04T13:35:38Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-05-4",
-    "title": "Intellectual Debt After Generative AI",
-    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50757517",
-    "source": "Hacker News",
-    "points": 511,
-    "comments": 358,
-    "publishedAt": "2026-12-04T07:24:44Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-05-5",
-    "title": "Keeping HTTPS Connections Safe in Chrome",
-    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50756729",
-    "source": "Hacker News",
-    "points": 509,
-    "comments": 278,
-    "publishedAt": "2026-12-04T05:16:56Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-05-6",
-    "title": "Post-Quantum GitHub SSH",
-    "url": "https://bauer.codes/post/2026/12/post-quantum-github-ssh/",
-    "discussUrl": "https://lobste.rs/s/xibh7v/post_quantum_github_ssh",
-    "source": "Lobsters",
-    "points": 59,
-    "comments": 10,
-    "publishedAt": "2026-12-04T14:34:00.609-06:00",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-05-7",
-    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-    "url": "https://huggingface.co/papers/2612.05524",
-    "discussUrl": "https://huggingface.co/papers/2612.05524",
-    "source": "HF Papers",
-    "points": 40,
-    "comments": 2,
-    "publishedAt": "2026-12-02T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-05-8",
-    "title": "How I almost found the eMudhra d=4 Private Key",
-    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "discussUrl": "https://news.ycombinator.com/item?id=50758376",
-    "source": "Hacker News",
-    "points": 353,
-    "comments": 75,
-    "publishedAt": "2026-12-04T09:15:31Z",
     "category": "dev"
    }
   ]
