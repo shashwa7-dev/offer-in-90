@@ -1,6 +1,45 @@
 {
   "weeks": [
     {
+      "weekOf": "2026-12-20",
+      "generatedAt": "2026-12-20T13:00:00.000Z",
+      "counts": { "leetcode": 60, "reddit": 0, "web": 0 },
+      "headline": "Amazon online assessments now commonly include an AI-assisted code-repository question, and one candidate reports the first interview round moving to AI-assisted coding too. Atlassian frontend loops also report an AI-enabled coding round.",
+      "companies": [
+        {
+          "company": "Amazon",
+          "reports": 5,
+          "roles": ["swe"],
+          "loop": "Online assessment reported as a DSA question plus a code-repository task with an AI coding assistant, a work simulation and work-style surveys. One candidate says HR described the first interview round as AI-assisted DSA/repo coding.",
+          "changes": ["AI-assisted repository question in the OA (4 of 5 posts)", "First interview round described as AI-assisted coding (1 post, relayed from HR)"],
+          "questions": ["Fix bugs in an unfamiliar repo with an AI assistant", "Lexicographically largest identifier", "Most and least loaded bin (O(1) design)"],
+          "prep": "Practise debugging unfamiliar repos with an AI assistant and verifying its output, alongside normal DSA.",
+          "confidence": "medium",
+          "citations": [
+            "https://leetcode.com/discuss/post/8641976/need-help-amazon-1st-round-dsa-is-now-ai-7okv/",
+            "https://leetcode.com/discuss/post/8647264/amazon-ai-assistant-repository-coding-qu-xu6x/",
+            "https://leetcode.com/discuss/post/8652780/amazon-sde-oa-2026-format-what-to-expect-53tp/",
+            "https://leetcode.com/discuss/post/8636804/amazon-sde-2-onlines-assessment-oa-codin-7xnp/",
+            "https://leetcode.com/discuss/post/8643402/amazon-sde-oa-ai-coding-assistant-in-a-r-gwqm/"
+          ]
+        },
+        {
+          "company": "Atlassian",
+          "reports": 2,
+          "roles": ["swe", "frontend"],
+          "loop": "Technical screen, then an AI-enabled coding round, live coding, system design and a values round.",
+          "changes": ["AI-assisted/AI-enabled coding round (2 of 2 posts, including a Senior Frontend P50 loop)"],
+          "questions": ["AI-enabled frontend coding", "Coding with follow-up and design discussion"],
+          "prep": "Rehearse building and extending a small frontend feature while using an AI assistant.",
+          "confidence": "medium",
+          "citations": [
+            "https://leetcode.com/discuss/post/8651294/atlassian-senior-swe-p40-interview-exper-o4a1/",
+            "https://leetcode.com/discuss/post/8652509/upcoming-ai-coding-for-senior-frontend-e-t0wu/"
+          ]
+        }
+      ]
+    },
+    {
       "weekOf": "2026-12-13",
       "generatedAt": "2026-12-13T13:00:00.000Z",
       "counts": { "leetcode": 49, "reddit": 0, "web": 0 },

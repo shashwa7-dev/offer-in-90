@@ -1,6 +1,32 @@
 {
-  "generatedAt": "2026-11-29T13:00:00.000Z",
+  "generatedAt": "2026-12-20T13:00:00.000Z",
   "items": [
+    {
+      "id": "2026-12-20-patterns-dev-rsc",
+      "date": "2026-12-20",
+      "kind": "outdated",
+      "priority": "should",
+      "area": "fe",
+      "title": "patterns.dev React Server Components link no longer resolves on www host",
+      "why": "The www.patterns.dev host no longer resolves; the same page is served at patterns.dev.",
+      "url": "https://patterns.dev/react/react-server-components",
+      "sources": ["https://patterns.dev/react/react-server-components"],
+      "target": "url:https://www.patterns.dev/react/react-server-components/",
+      "replacementUrl": "https://patterns.dev/react/react-server-components"
+    },
+    {
+      "id": "2026-12-20-patterns-dev-react",
+      "date": "2026-12-20",
+      "kind": "outdated",
+      "priority": "fyi",
+      "area": "sd",
+      "title": "patterns.dev React index link no longer resolves on www host",
+      "why": "The www.patterns.dev host no longer resolves; use the bare patterns.dev domain.",
+      "url": "https://patterns.dev/react/react-server-components",
+      "sources": ["https://patterns.dev/react/react-server-components"],
+      "target": "url:https://www.patterns.dev/react/",
+      "replacementUrl": "https://patterns.dev/react"
+    },
     {
       "id": "2026-11-09-google-ai-assisted-coding",
       "date": "2026-11-09",
