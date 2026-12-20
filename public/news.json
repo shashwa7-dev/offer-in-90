@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-19T01:45:20.974Z",
+ "generatedAt": "2026-12-20T01:29:46.656Z",
  "days": {
+  "2026-12-20": [
+   {
+    "id": "2026-12-20-1",
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "discussUrl": "https://news.ycombinator.com/item?id=50965083",
+    "source": "Hacker News",
+    "points": 1998,
+    "comments": 705,
+    "publishedAt": "2026-12-19T14:06:24Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-20-2",
+    "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+    "url": "https://github.com/the-shop/mitnc",
+    "discussUrl": "https://news.ycombinator.com/item?id=50966598",
+    "source": "Hacker News",
+    "points": 1670,
+    "comments": 407,
+    "publishedAt": "2026-12-19T16:14:51Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-20-3",
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "discussUrl": "https://huggingface.co/papers/2612.28817",
+    "source": "HF Papers",
+    "points": 82,
+    "comments": 3,
+    "publishedAt": "2026-12-17T09:40:56.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-20-4",
+    "title": "Expanding our safeguards on AI research",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "discussUrl": "https://news.ycombinator.com/item?id=50960304",
+    "source": "Hacker News",
+    "points": 757,
+    "comments": 771,
+    "publishedAt": "2026-12-19T01:45:19Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-20-5",
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "discussUrl": "https://huggingface.co/papers/2612.29160",
+    "source": "HF Papers",
+    "points": 67,
+    "comments": 3,
+    "publishedAt": "2026-12-17T12:08:15.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-20-6",
+    "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+    "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=50960211",
+    "source": "Hacker News",
+    "points": 424,
+    "comments": 264,
+    "publishedAt": "2026-12-19T01:31:44Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-20-7",
+    "title": "Don't pay Claude API rates",
+    "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=50971112",
+    "source": "Hacker News",
+    "points": 357,
+    "comments": 183,
+    "publishedAt": "2026-12-19T22:47:07Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-20-10",
+    "title": "Are we over Electron yet?",
+    "url": "https://areweoverelectronyet.com",
+    "discussUrl": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+    "source": "Lobsters",
+    "points": 27,
+    "comments": 16,
+    "publishedAt": "2026-12-19T11:56:52.295-06:00",
+    "category": "dev"
+   }
+  ],
   "2026-12-19": [
    {
     "id": "2026-12-19-1",
@@ -1113,96 +1203,6 @@
     "points": 21,
     "comments": 14,
     "publishedAt": "2026-12-05T14:14:36.297-06:00",
-    "category": "dev"
-   }
-  ],
-  "2026-12-06": [
-   {
-    "id": "2026-12-06-1",
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "discussUrl": "https://news.ycombinator.com/item?id=50775641",
-    "source": "Hacker News",
-    "points": 957,
-    "comments": 686,
-    "publishedAt": "2026-12-05T17:22:31Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-06-2",
-    "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-    "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-    "discussUrl": "https://news.ycombinator.com/item?id=50772977",
-    "source": "Hacker News",
-    "points": 570,
-    "comments": 291,
-    "publishedAt": "2026-12-05T12:51:07Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-06-3",
-    "title": "FreeHand",
-    "url": "https://microsoft.github.io/FreeHand/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50770612",
-    "source": "Hacker News",
-    "points": 396,
-    "comments": 186,
-    "publishedAt": "2026-12-05T05:29:40Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-06-4",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "url": "https://mistral.ai/products/vibe/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50774578",
-    "source": "Hacker News",
-    "points": 345,
-    "comments": 121,
-    "publishedAt": "2026-12-05T15:38:36Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-06-5",
-    "title": "Anthropic is not living up to its ideals",
-    "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
-    "discussUrl": "https://news.ycombinator.com/item?id=50777628",
-    "source": "Hacker News",
-    "points": 316,
-    "comments": 213,
-    "publishedAt": "2026-12-05T20:43:01Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-06-6",
-    "title": "Why not rewrite ESLint in Rust?",
-    "url": "https://github.com/eslint/eslint/discussions/21626",
-    "discussUrl": "https://news.ycombinator.com/item?id=50773224",
-    "source": "Hacker News",
-    "points": 245,
-    "comments": 221,
-    "publishedAt": "2026-12-05T13:19:55Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-06-7",
-    "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots 😈",
-    "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-    "discussUrl": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-    "source": "dev.to",
-    "points": 106,
-    "comments": 96,
-    "publishedAt": "2026-12-04T11:36:26Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-06-8",
-    "title": "What broke when I enabled PQC for Git and SSH",
-    "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-    "discussUrl": "https://news.ycombinator.com/item?id=50770294",
-    "source": "Hacker News",
-    "points": 206,
-    "comments": 78,
-    "publishedAt": "2026-12-05T04:34:53Z",
     "category": "dev"
    }
   ]
