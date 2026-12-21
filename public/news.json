@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-20T01:29:46.656Z",
+ "generatedAt": "2026-12-21T01:38:43.365Z",
  "days": {
+  "2026-12-21": [
+   {
+    "id": "2026-12-21-1",
+    "title": "Block Anthropic traffic from your websites",
+    "url": "https://github.com/LEXUGE/robotic",
+    "discussUrl": "https://news.ycombinator.com/item?id=50976255",
+    "source": "Hacker News",
+    "points": 1392,
+    "comments": 602,
+    "publishedAt": "2026-12-20T12:37:23Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-21-2",
+    "title": "It's already too late",
+    "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=50978627",
+    "source": "Hacker News",
+    "points": 685,
+    "comments": 659,
+    "publishedAt": "2026-12-20T16:41:00Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-21-3",
+    "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+    "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+    "discussUrl": "https://news.ycombinator.com/item?id=50975635",
+    "source": "Hacker News",
+    "points": 680,
+    "comments": 341,
+    "publishedAt": "2026-12-20T11:13:15Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-21-4",
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "url": "https://colinhacks.com/essays/typescript-content-mappers",
+    "discussUrl": "https://news.ycombinator.com/item?id=50974454",
+    "source": "Hacker News",
+    "points": 544,
+    "comments": 140,
+    "publishedAt": "2026-12-20T07:48:49Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-21-5",
+    "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+    "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+    "discussUrl": "https://news.ycombinator.com/item?id=50972876",
+    "source": "Hacker News",
+    "points": 468,
+    "comments": 227,
+    "publishedAt": "2026-12-20T02:44:21Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-21-6",
+    "title": "I got a live feed of everyone's Gemini chat titles",
+    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "discussUrl": "https://news.ycombinator.com/item?id=50980867",
+    "source": "Hacker News",
+    "points": 460,
+    "comments": 143,
+    "publishedAt": "2026-12-20T19:52:05Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-21-7",
+    "title": "Show HN: A web browser for going down rabbit holes",
+    "url": "https://news.ycombinator.com/item?id=50975131",
+    "discussUrl": "https://news.ycombinator.com/item?id=50975131",
+    "source": "Hacker News",
+    "points": 419,
+    "comments": 190,
+    "publishedAt": "2026-12-20T09:50:06Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-21-8",
+    "title": "Are we over Electron yet?",
+    "url": "https://areweoverelectronyet.com",
+    "discussUrl": "https://lobste.rs/s/pxroda/are_we_over_electron_yet",
+    "source": "Lobsters",
+    "points": 51,
+    "comments": 53,
+    "publishedAt": "2026-12-19T11:56:52.295-06:00",
+    "category": "dev"
+   }
+  ],
   "2026-12-20": [
    {
     "id": "2026-12-20-1",
@@ -1147,63 +1237,6 @@
     "comments": 1,
     "publishedAt": "2026-12-06T19:00:00.000Z",
     "category": "research"
-   }
-  ],
-  "2026-12-07": [
-   {
-    "id": "2026-12-07-1",
-    "title": "Making open-source models reliable research assistants for mathematicians",
-    "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-    "discussUrl": "https://news.ycombinator.com/item?id=50784883",
-    "source": "Hacker News",
-    "points": 820,
-    "comments": 297,
-    "publishedAt": "2026-12-06T16:04:41Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-07-2",
-    "title": "LLM UI smells and how to avoid them",
-    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-    "discussUrl": "https://news.ycombinator.com/item?id=50783703",
-    "source": "Hacker News",
-    "points": 817,
-    "comments": 290,
-    "publishedAt": "2026-12-06T13:36:11Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-07-3",
-    "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-    "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-    "discussUrl": "https://news.ycombinator.com/item?id=50781297",
-    "source": "Hacker News",
-    "points": 412,
-    "comments": 159,
-    "publishedAt": "2026-12-06T05:37:18Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-07-4",
-    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-    "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50780836",
-    "source": "Hacker News",
-    "points": 411,
-    "comments": 126,
-    "publishedAt": "2026-12-06T04:03:56Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-07-8",
-    "title": "addEventListener discards duplicates",
-    "url": "https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/",
-    "discussUrl": "https://lobste.rs/s/oxoqmc/addeventlistener_discards_duplicates",
-    "source": "Lobsters",
-    "points": 21,
-    "comments": 14,
-    "publishedAt": "2026-12-05T14:14:36.297-06:00",
-    "category": "dev"
    }
   ]
  }
