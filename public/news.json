@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-23T02:58:35.777Z",
+ "generatedAt": "2026-12-24T02:57:38.558Z",
  "days": {
+  "2026-12-24": [
+   {
+    "id": "2026-12-24-1",
+    "title": "Tell HN: Claude is stopping my everything",
+    "url": "https://news.ycombinator.com/item?id=51019938",
+    "discussUrl": "https://news.ycombinator.com/item?id=51019938",
+    "source": "Hacker News",
+    "points": 1586,
+    "comments": 711,
+    "publishedAt": "2026-12-23T08:07:08Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-24-2",
+    "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+    "url": "https://huggingface.co/papers/2612.36899",
+    "discussUrl": "https://huggingface.co/papers/2612.36899",
+    "source": "HF Papers",
+    "points": 97,
+    "comments": 2,
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-24-3",
+    "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+    "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51022703",
+    "source": "Hacker News",
+    "points": 569,
+    "comments": 185,
+    "publishedAt": "2026-12-23T13:19:20Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-24-4",
+    "title": "Undocumented Hacker News Features",
+    "url": "https://github.com/minimaxir/hacker-news-undocumented",
+    "discussUrl": "https://news.ycombinator.com/item?id=51022690",
+    "source": "Hacker News",
+    "points": 546,
+    "comments": 162,
+    "publishedAt": "2026-12-23T13:18:34Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-24-5",
+    "title": "Moonshot Kimi 3.2 Flash",
+    "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+    "discussUrl": "https://news.ycombinator.com/item?id=51019176",
+    "source": "Hacker News",
+    "points": 486,
+    "comments": 168,
+    "publishedAt": "2026-12-23T06:27:34Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-24-6",
+    "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+    "url": "https://huggingface.co/papers/2612.37744",
+    "discussUrl": "https://huggingface.co/papers/2612.37744",
+    "source": "HF Papers",
+    "points": 39,
+    "comments": 2,
+    "publishedAt": "2026-12-21T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-24-7",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51026332",
+    "source": "Hacker News",
+    "points": 361,
+    "comments": 174,
+    "publishedAt": "2026-12-23T17:46:50Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-24-8",
+    "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+    "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+    "discussUrl": "https://news.ycombinator.com/item?id=51018472",
+    "source": "Hacker News",
+    "points": 352,
+    "comments": 50,
+    "publishedAt": "2026-12-23T04:44:21Z",
+    "category": "dev"
+   }
+  ],
   "2026-12-23": [
    {
     "id": "2026-12-23-1",
@@ -1147,96 +1237,6 @@
     "comments": 339,
     "publishedAt": "2026-12-11T02:39:54Z",
     "category": "ai"
-   }
-  ],
-  "2026-12-10": [
-   {
-    "id": "2026-12-10-1",
-    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-    "url": "https://huggingface.co/papers/2612.13820",
-    "discussUrl": "https://huggingface.co/papers/2612.13820",
-    "source": "HF Papers",
-    "points": 109,
-    "comments": 2,
-    "publishedAt": "2026-12-07T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-10-2",
-    "title": "Why are we taking AI executives seriously?",
-    "url": "https://news.ycombinator.com/item?id=50822944",
-    "discussUrl": "https://news.ycombinator.com/item?id=50822944",
-    "source": "Hacker News",
-    "points": 803,
-    "comments": 745,
-    "publishedAt": "2026-12-09T14:23:33Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-10-3",
-    "title": "Theta – A foundation model trained on neural network weights directly",
-    "url": "https://weightspacelabs.ai/theta/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50823377",
-    "source": "Hacker News",
-    "points": 555,
-    "comments": 180,
-    "publishedAt": "2026-12-09T14:59:58Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-10-4",
-    "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-    "url": "https://huggingface.co/papers/2612.15097",
-    "discussUrl": "https://huggingface.co/papers/2612.15097",
-    "source": "HF Papers",
-    "points": 43,
-    "comments": 1,
-    "publishedAt": "2026-12-08T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-10-5",
-    "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-    "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-    "discussUrl": "https://news.ycombinator.com/item?id=50826435",
-    "source": "Hacker News",
-    "points": 423,
-    "comments": 142,
-    "publishedAt": "2026-12-09T18:24:12Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-10-6",
-    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-    "discussUrl": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-    "source": "Simon Willison",
-    "points": 0,
-    "comments": 0,
-    "publishedAt": "2026-12-09T04:01:29+00:00",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-10-8",
-    "title": "Run iOS 27 as an App on Android",
-    "url": "https://github.com/tiann/iDroid",
-    "discussUrl": "https://news.ycombinator.com/item?id=50833569",
-    "source": "Hacker News",
-    "points": 296,
-    "comments": 112,
-    "publishedAt": "2026-12-10T04:39:10Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-10-12",
-    "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
-    "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
-    "discussUrl": "https://news.ycombinator.com/item?id=50831882",
-    "source": "Hacker News",
-    "points": 182,
-    "comments": 39,
-    "publishedAt": "2026-12-10T01:10:32Z",
-    "category": "dev"
    }
   ]
  }
