@@ -1,6 +1,85 @@
 {
- "generatedAt": "2026-12-25T02:48:55.259Z",
+ "generatedAt": "2026-12-26T02:40:38.371Z",
  "days": {
+  "2026-12-26": [
+   {
+    "id": "2026-12-26-1",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "discussUrl": "https://huggingface.co/papers/2612.41291",
+    "source": "HF Papers",
+    "points": 119,
+    "comments": 2,
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-26-2",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://huggingface.co/papers/2612.41450",
+    "discussUrl": "https://huggingface.co/papers/2612.41450",
+    "source": "HF Papers",
+    "points": 101,
+    "comments": 2,
+    "publishedAt": "2026-12-23T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-26-3",
+    "title": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51050669",
+    "source": "Hacker News",
+    "points": 298,
+    "comments": 111,
+    "publishedAt": "2026-12-25T15:49:54Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-26-4",
+    "title": "The Grug Brained AI-Developer: An LLM appendix",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "discussUrl": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+    "source": "Lobsters",
+    "points": 34,
+    "comments": 11,
+    "publishedAt": "2026-12-25T09:10:08.055-06:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-26-5",
+    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "url": "https://news.ycombinator.com/item?id=51050528",
+    "discussUrl": "https://news.ycombinator.com/item?id=51050528",
+    "source": "Hacker News",
+    "points": 260,
+    "comments": 173,
+    "publishedAt": "2026-12-25T15:34:21Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-26-6",
+    "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "discussUrl": "https://news.ycombinator.com/item?id=51053188",
+    "source": "Hacker News",
+    "points": 235,
+    "comments": 134,
+    "publishedAt": "2026-12-25T19:58:31Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-26-7",
+    "title": "Zerotier Data Security Incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "discussUrl": "https://news.ycombinator.com/item?id=51045551",
+    "source": "Hacker News",
+    "points": 191,
+    "comments": 77,
+    "publishedAt": "2026-12-25T02:49:27Z",
+    "category": "dev"
+   }
+  ],
   "2026-12-25": [
    {
     "id": "2026-12-25-1",
@@ -1147,96 +1226,6 @@
     "comments": 148,
     "publishedAt": "2026-12-12T21:00:02Z",
     "category": "ai"
-   }
-  ],
-  "2026-12-12": [
-   {
-    "id": "2026-12-12-1",
-    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-    "discussUrl": "https://news.ycombinator.com/item?id=50852005",
-    "source": "Hacker News",
-    "points": 2002,
-    "comments": 967,
-    "publishedAt": "2026-12-11T12:28:05Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-12-2",
-    "title": "GPT-6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50857431",
-    "source": "Hacker News",
-    "points": 1504,
-    "comments": 815,
-    "publishedAt": "2026-12-11T18:57:48Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-12-3",
-    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-    "url": "https://huggingface.co/papers/2612.17181",
-    "discussUrl": "https://huggingface.co/papers/2612.17181",
-    "source": "HF Papers",
-    "points": 128,
-    "comments": 2,
-    "publishedAt": "2026-12-09T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-12-4",
-    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-    "url": "https://huggingface.co/papers/2612.17246",
-    "discussUrl": "https://huggingface.co/papers/2612.17246",
-    "source": "HF Papers",
-    "points": 87,
-    "comments": 2,
-    "publishedAt": "2026-12-09T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-12-5",
-    "title": "A Statement from Cryptography Researchers",
-    "url": "https://cryptography-letter.ai",
-    "discussUrl": "https://news.ycombinator.com/item?id=50852427",
-    "source": "Hacker News",
-    "points": 461,
-    "comments": 137,
-    "publishedAt": "2026-12-11T13:13:34Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-12-6",
-    "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-    "url": "https://twitter.com/jcenters/status/2131159012800626885",
-    "discussUrl": "https://news.ycombinator.com/item?id=50855390",
-    "source": "Hacker News",
-    "points": 457,
-    "comments": 316,
-    "publishedAt": "2026-12-11T16:36:22Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-12-8",
-    "title": "IBM banning communications about HashiCorp incident",
-    "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
-    "discussUrl": "https://news.ycombinator.com/item?id=50858627",
-    "source": "Hacker News",
-    "points": 419,
-    "comments": 107,
-    "publishedAt": "2026-12-11T20:17:24Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-12-9",
-    "title": "1.111B Class .xyz domains",
-    "url": "https://gowtham.dev/blog/1-111-class.html",
-    "discussUrl": "https://lobste.rs/s/w2b0wx/1_111b_class_xyz_domains",
-    "source": "Lobsters",
-    "points": 42,
-    "comments": 15,
-    "publishedAt": "2026-12-11T02:36:33.973-06:00",
-    "category": "dev"
    }
   ]
  }
