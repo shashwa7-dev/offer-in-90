@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-26T02:40:38.371Z",
+ "generatedAt": "2026-12-27T02:02:57.362Z",
  "days": {
+  "2026-12-27": [
+   {
+    "id": "2026-12-27-1",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "discussUrl": "https://news.ycombinator.com/item?id=51062875",
+    "source": "Hacker News",
+    "points": 791,
+    "comments": 331,
+    "publishedAt": "2026-12-26T16:19:19Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-27-2",
+    "title": "If using Opus 5.6, check your projects and skills with a different provider",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51062162",
+    "source": "Hacker News",
+    "points": 531,
+    "comments": 273,
+    "publishedAt": "2026-12-26T15:33:02Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-27-3",
+    "title": "The Grug Brained AI-Developer: An LLM appendix (2025)",
+    "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+    "discussUrl": "https://lobste.rs/s/uxh33q/grug_brained_ai_developer_llm_appendix",
+    "source": "Lobsters",
+    "points": 53,
+    "comments": 30,
+    "publishedAt": "2026-12-25T09:10:08.055-06:00",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-27-4",
+    "title": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "discussUrl": "https://lobste.rs/s/dxvhd8/freenet_1_0",
+    "source": "Lobsters",
+    "points": 33,
+    "comments": 9,
+    "publishedAt": "2026-12-25T22:30:05.027-06:00",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-27-5",
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "discussUrl": "https://news.ycombinator.com/item?id=51062008",
+    "source": "Hacker News",
+    "points": 248,
+    "comments": 141,
+    "publishedAt": "2026-12-26T15:20:23Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-27-6",
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "discussUrl": "https://news.ycombinator.com/item?id=51059526",
+    "source": "Hacker News",
+    "points": 228,
+    "comments": 64,
+    "publishedAt": "2026-12-26T10:26:18Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-27-9",
+    "title": "Happy Eyeballs v3 in Firefox",
+    "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "discussUrl": "https://news.ycombinator.com/item?id=51058181",
+    "source": "Hacker News",
+    "points": 162,
+    "comments": 97,
+    "publishedAt": "2026-12-26T06:49:32Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-27-10",
+    "title": "Comparing parallel functional array languages: Programming and performance",
+    "url": "https://www.sciencedirect.com/science/article/pii/S074373152600153X",
+    "discussUrl": "https://lobste.rs/s/nwenxs/comparing_parallel_functional_array",
+    "source": "Lobsters",
+    "points": 18,
+    "comments": 2,
+    "publishedAt": "2026-12-25T22:50:51.913-06:00",
+    "category": "dev"
+   }
+  ],
   "2026-12-26": [
    {
     "id": "2026-12-26-1",
@@ -1157,74 +1247,6 @@
     "points": 44,
     "comments": 4,
     "publishedAt": "2026-12-13T14:02:59Z",
-    "category": "ai"
-   }
-  ],
-  "2026-12-13": [
-   {
-    "id": "2026-12-13-1",
-    "title": "The abc conjecture [pdf]",
-    "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-    "discussUrl": "https://news.ycombinator.com/item?id=50867875",
-    "source": "Hacker News",
-    "points": 557,
-    "comments": 523,
-    "publishedAt": "2026-12-12T18:11:14Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-13-2",
-    "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-    "discussUrl": "https://news.ycombinator.com/item?id=50867581",
-    "source": "Hacker News",
-    "points": 339,
-    "comments": 98,
-    "publishedAt": "2026-12-12T17:42:47Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-13-3",
-    "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-    "url": "https://github.com/McFredward/TableTop-Beamer",
-    "discussUrl": "https://news.ycombinator.com/item?id=50867196",
-    "source": "Hacker News",
-    "points": 339,
-    "comments": 70,
-    "publishedAt": "2026-12-12T17:02:50Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-13-4",
-    "title": "Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond",
-    "url": "https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/",
-    "discussUrl": "https://lobste.rs/s/z9qzw8/skyrocketing_hardware_costs_what_this",
-    "source": "Lobsters",
-    "points": 41,
-    "comments": 21,
-    "publishedAt": "2026-12-12T03:20:25.918-06:00",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-13-5",
-    "title": "Show HN: Building a peer to peer \"internet\"",
-    "url": "https://github.com/plainprince/pwb",
-    "discussUrl": "https://news.ycombinator.com/item?id=50864434",
-    "source": "Hacker News",
-    "points": 229,
-    "comments": 136,
-    "publishedAt": "2026-12-12T10:35:10Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-13-6",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-    "discussUrl": "https://news.ycombinator.com/item?id=50869544",
-    "source": "Hacker News",
-    "points": 171,
-    "comments": 148,
-    "publishedAt": "2026-12-12T21:00:02Z",
     "category": "ai"
    }
   ]
