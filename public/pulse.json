@@ -1,6 +1,29 @@
 {
   "weeks": [
     {
+      "weekOf": "2026-12-27",
+      "generatedAt": "2026-12-27T13:00:00.000Z",
+      "counts": { "leetcode": 47, "reddit": 0, "web": 0 },
+      "headline": "Amazon's online assessment keeps being described as DSA plus an AI-assisted code-repository task and a work simulation; new reports this week repeat last week's picture. Other target companies had too few solid reports to draw conclusions.",
+      "companies": [
+        {
+          "company": "Amazon",
+          "reports": 3,
+          "roles": ["swe"],
+          "loop": "OA reported as a ~100-minute coding section (one DSA question plus a repository task with a built-in AI assistant), then a ~45-minute work simulation and work-style survey.",
+          "changes": ["AI-assisted repository/debugging question in the OA (3 of 3 posts)", "One candidate warns against leaning too heavily on the AI assistant during debugging (1 post)"],
+          "questions": ["Fix bugs in an unfamiliar repo with an AI assistant", "One traditional DSA question", "Work simulation scenarios"],
+          "prep": "Practise debugging unfamiliar repos with an AI assistant while checking its output yourself, alongside normal DSA.",
+          "confidence": "medium",
+          "citations": [
+            "https://leetcode.com/discuss/post/8647264/amazon-ai-assistant-repository-coding-qu-xu6x/",
+            "https://leetcode.com/discuss/post/8652780/amazon-sde-oa-2026-format-what-to-expect-53tp/",
+            "https://leetcode.com/discuss/post/8661347/amazon-university-oa-experience-dsa-ai-c-t4d3/"
+          ]
+        }
+      ]
+    },
+    {
       "weekOf": "2026-12-20",
       "generatedAt": "2026-12-20T13:00:00.000Z",
       "counts": { "leetcode": 60, "reddit": 0, "web": 0 },

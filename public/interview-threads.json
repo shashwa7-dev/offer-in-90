@@ -1,51 +1,31 @@
 {
- "collectedAt": "2026-12-20T02:05:17.080Z",
+ "collectedAt": "2026-12-27T02:43:09.377Z",
  "window": {
-  "from": "2026-12-06T02:04:51.696Z",
-  "to": "2026-12-20T02:04:51.696Z",
+  "from": "2026-12-13T02:42:45.102Z",
+  "to": "2026-12-27T02:42:45.102Z",
   "days": 14
  },
  "sources": {
-  "leetcode": 214,
+  "leetcode": 220,
   "reddit": 0
  },
  "companies": {
   "Google": {
    "group": "Big tech",
-   "threads": 6,
-   "engagement": 161,
+   "threads": 7,
+   "engagement": 155,
    "roles": [
     "fde"
    ],
    "top": [
     {
-     "title": "Google India Interview Experience | 3.5 YOE",
-     "url": "https://leetcode.com/discuss/post/8638282/google-india-interview-experience-35-yoe-9hj4/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-08T02:31:44.461200+00:00",
-     "upvotes": 6,
-     "comments": 14,
-     "views": 1472,
-     "roles": []
-    },
-    {
-     "title": "Google L5 Chances",
-     "url": "https://leetcode.com/discuss/post/8639059/google-l5-chances-by-god_coding-d7rw/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-08T12:39:05.065313+00:00",
-     "upvotes": 8,
-     "comments": 5,
-     "views": 989,
-     "roles": []
-    },
-    {
      "title": "Google Interview Feedback – Positive or Negative?",
      "url": "https://leetcode.com/discuss/post/8653568/google-interview-feedback-positive-or-ne-wbuz/",
      "source": "LeetCode",
      "createdAt": "2026-12-19T11:34:48.662636+00:00",
-     "upvotes": 0,
-     "comments": 10,
-     "views": 534,
+     "upvotes": 2,
+     "comments": 21,
+     "views": 1712,
      "roles": []
     },
     {
@@ -55,37 +35,57 @@
      "createdAt": "2026-12-16T11:55:06.154376+00:00",
      "upvotes": 4,
      "comments": 4,
-     "views": 675,
+     "views": 816,
      "roles": []
     },
     {
-     "title": "Google SDE III Mobile Developer (Android) ",
-     "url": "https://leetcode.com/discuss/post/8636033/google-sde-iii-mobile-developer-android-651to/",
+     "title": "Senior SWE  Google [Dublin]",
+     "url": "https://leetcode.com/discuss/post/8661737/google-senior-swe-dublin-by-anonymous_us-u7qe/",
      "source": "LeetCode",
-     "createdAt": "2026-12-06T03:59:43.688098+00:00",
-     "upvotes": 3,
-     "comments": 4,
-     "views": 412,
+     "createdAt": "2026-12-26T04:13:47.115239+00:00",
+     "upvotes": 1,
+     "comments": 7,
+     "views": 531,
      "roles": []
     },
     {
-     "title": "Google FDE Technical Round (DSA)",
-     "url": "https://leetcode.com/discuss/post/8640649/google-fde-technical-round-dsa-by-amxn17-nnix/",
+     "title": "Google Forward deployed Engineer role Singapore",
+     "url": "https://leetcode.com/discuss/post/8662438/google-forward-deployed-engineer-role-si-lqs7/",
      "source": "LeetCode",
-     "createdAt": "2026-12-09T15:37:07.173508+00:00",
-     "upvotes": 0,
+     "createdAt": "2026-12-26T13:51:01.752092+00:00",
+     "upvotes": 5,
      "comments": 1,
-     "views": 314,
+     "views": 212,
      "roles": [
       "fde"
      ]
+    },
+    {
+     "title": "Google : SWE New Grad 2026 USA: Interview Experience : Passed HC, no team match",
+     "url": "https://leetcode.com/discuss/post/8655786/google-swe-new-grad-2026-usa-interview-e-7usc/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-21T07:16:10.142843+00:00",
+     "upvotes": 4,
+     "comments": 2,
+     "views": 370,
+     "roles": []
+    },
+    {
+     "title": "Upcoming Google L3 interview.Help needed.",
+     "url": "https://leetcode.com/discuss/post/8655101/upcoming-google-l3-interviewhelp-needed-91soj/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-20T14:32:01.859361+00:00",
+     "upvotes": 4,
+     "comments": 2,
+     "views": 397,
+     "roles": []
     }
    ]
   },
   "Meta": {
    "group": "Big tech",
-   "threads": 1,
-   "engagement": 8,
+   "threads": 2,
+   "engagement": 11,
    "roles": [],
    "top": [
     {
@@ -95,14 +95,24 @@
      "createdAt": "2026-12-14T15:41:51.619491+00:00",
      "upvotes": 2,
      "comments": 0,
-     "views": 301,
+     "views": 327,
+     "roles": []
+    },
+    {
+     "title": "Meta SWE Intern OA",
+     "url": "https://leetcode.com/discuss/post/8660360/meta-swe-intern-oa-by-anonymous_user-l805/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-24T18:19:40.826173+00:00",
+     "upvotes": 0,
+     "comments": 1,
+     "views": 266,
      "roles": []
     }
    ]
   },
   "Microsoft": {
    "group": "Big tech",
-   "threads": 3,
+   "threads": 2,
    "engagement": 22,
    "roles": [],
    "top": [
@@ -113,7 +123,7 @@
      "createdAt": "2026-12-18T07:16:33.573043+00:00",
      "upvotes": 2,
      "comments": 3,
-     "views": 368,
+     "views": 522,
      "roles": []
     },
     {
@@ -123,75 +133,48 @@
      "createdAt": "2026-12-18T06:49:50.432519+00:00",
      "upvotes": 2,
      "comments": 0,
-     "views": 144,
-     "roles": []
-    },
-    {
-     "title": "Microsoft Core AI Tech round",
-     "url": "https://leetcode.com/discuss/post/8637753/microsoft-core-ai-tech-round-by-sdetengi-ce3t/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-07T13:39:10.460648+00:00",
-     "upvotes": 0,
-     "comments": 0,
-     "views": 183,
+     "views": 188,
      "roles": []
     }
    ]
   },
   "Amazon": {
    "group": "Big tech",
-   "threads": 20,
-   "engagement": 430,
-   "roles": [],
+   "threads": 17,
+   "engagement": 396,
+   "roles": [
+    "frontend",
+    "fullstack"
+   ],
    "top": [
+    {
+     "title": "Amazon SDE-2 Interview Experience | Compensation | 4 YOE | Backend | NIT ",
+     "url": "https://leetcode.com/discuss/post/8654171/amazon-sde-2-interview-experience-compen-dnou/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-19T18:51:31.973349+00:00",
+     "upvotes": 15,
+     "comments": 12,
+     "views": 2679,
+     "roles": []
+    },
     {
      "title": " Amazon SDE-2 Interview Experience | 4 YOE | Backend | NIT",
      "url": "https://leetcode.com/discuss/post/8649424/amazon-sde-2-interview-experience-4-yoe-4kgfx/",
      "source": "LeetCode",
      "createdAt": "2026-12-16T03:29:38.883396+00:00",
-     "upvotes": 14,
+     "upvotes": 15,
      "comments": 5,
-     "views": 1718,
+     "views": 1995,
      "roles": []
     },
     {
-     "title": "Amazon Data Engineer I  - Phone Interview",
-     "url": "https://leetcode.com/discuss/post/8640351/amazon-data-engineer-i-phone-interview-b-cukh/",
+     "title": "Amazon SDE-2 Interview Experience",
+     "url": "https://leetcode.com/discuss/post/8661126/amazon-sde-2-interview-experience-by-kha-cyg8/",
      "source": "LeetCode",
-     "createdAt": "2026-12-09T11:01:40.890236+00:00",
+     "createdAt": "2026-12-25T13:13:51.591628+00:00",
      "upvotes": 10,
      "comments": 6,
-     "views": 615,
-     "roles": []
-    },
-    {
-     "title": "Amazon | SDE II | Mexico | Offer [2026]",
-     "url": "https://leetcode.com/discuss/post/8641380/amazon-sde-ii-mexico-offer-2026-by-_roha-b7dj/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-10T05:13:39.519922+00:00",
-     "upvotes": 4,
-     "comments": 8,
-     "views": 2207,
-     "roles": []
-    },
-    {
-     "title": "Amazon SDE2 interview process",
-     "url": "https://leetcode.com/discuss/post/8635986/amazon-sde2-interview-process-by-anonymo-3jjo/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-06T02:48:45.467144+00:00",
-     "upvotes": 6,
-     "comments": 4,
-     "views": 1099,
-     "roles": []
-    },
-    {
-     "title": "Need Help -- Amazon 1st round DSA is now ai assisted coding .",
-     "url": "https://leetcode.com/discuss/post/8641976/need-help-amazon-1st-round-dsa-is-now-ai-7okv/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-10T13:17:27.476769+00:00",
-     "upvotes": 6,
-     "comments": 4,
-     "views": 535,
+     "views": 731,
      "roles": []
     },
     {
@@ -201,71 +184,74 @@
      "createdAt": "2026-12-14T16:53:44.059678+00:00",
      "upvotes": 2,
      "comments": 10,
-     "views": 420,
-     "roles": []
-    }
-   ]
-  },
-  "Apple": {
-   "group": "Big tech",
-   "threads": 3,
-   "engagement": 37,
-   "roles": [],
-   "top": [
-    {
-     "title": "Apple Interview query(~7.5 year Exp)",
-     "url": "https://leetcode.com/discuss/post/8640804/apple-interview-query75-year-exp-by-anon-2pgk/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-09T17:13:34.282219+00:00",
-     "upvotes": 3,
-     "comments": 3,
-     "views": 507,
+     "views": 469,
      "roles": []
     },
     {
-     "title": "Apple AI and Cloud Data Platform Interview coming up (how to prep)",
-     "url": "https://leetcode.com/discuss/post/8639567/apple-ai-and-cloud-data-platform-intervi-y2wz/",
+     "title": "Amazon SDE II (Mid) Interview Experience | Passed OA + phone screen, reached the final loop(ghosted)",
+     "url": "https://leetcode.com/discuss/post/8661659/amazon-sde-ii-mid-interview-experience-p-oslk/",
      "source": "LeetCode",
-     "createdAt": "2026-12-08T19:36:18.590214+00:00",
-     "upvotes": 2,
-     "comments": 3,
-     "views": 570,
-     "roles": []
-    },
-    {
-     "title": "Apple Interview Query - 7.5 year Experience.",
-     "url": "https://leetcode.com/discuss/post/8644640/apple-interview-query-75-year-experience-yvcj/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-12T15:54:16.790865+00:00",
-     "upvotes": 0,
+     "createdAt": "2026-12-26T02:28:39.915971+00:00",
+     "upvotes": 7,
      "comments": 1,
-     "views": 333,
+     "views": 367,
+     "roles": [
+      "frontend",
+      "fullstack"
+     ]
+    },
+    {
+     "title": "AMAZON SDE-1 OA and INTERVIEW EXPERIENCE- DEC 2026",
+     "url": "https://leetcode.com/discuss/post/8653798/amazon-sde-1-oa-and-interview-experience-8nvb/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-19T14:29:20.516858+00:00",
+     "upvotes": 6,
+     "comments": 2,
+     "views": 390,
      "roles": []
     }
    ]
   },
-  "Airbnb": {
+  "Nvidia": {
    "group": "Big tech",
    "threads": 1,
-   "engagement": 26,
+   "engagement": 0,
    "roles": [],
    "top": [
     {
-     "title": "Airbnb SWE Intern Technical Interview",
-     "url": "https://leetcode.com/discuss/post/8639806/airbnb-swe-intern-technical-interview-by-3xtx/",
+     "title": "NVIDIA Solutions Architect: HackerRank format?",
+     "url": "https://leetcode.com/discuss/post/8662511/nvidia-solutions-architect-hackerrank-fo-pzw2/",
      "source": "LeetCode",
-     "createdAt": "2026-12-09T01:26:52.236326+00:00",
-     "upvotes": 4,
-     "comments": 5,
-     "views": 766,
+     "createdAt": "2026-12-26T14:36:14.214530+00:00",
+     "upvotes": 0,
+     "comments": 0,
+     "views": 49,
+     "roles": []
+    }
+   ]
+  },
+  "Stripe": {
+   "group": "Big tech",
+   "threads": 1,
+   "engagement": 6,
+   "roles": [],
+   "top": [
+    {
+     "title": "Stripe interview",
+     "url": "https://leetcode.com/discuss/post/8660242/stripe-interview-by-raducocea18-6she/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-24T16:50:22.523467+00:00",
+     "upvotes": 0,
+     "comments": 2,
+     "views": 421,
      "roles": []
     }
    ]
   },
   "Atlassian": {
    "group": "Big tech",
-   "threads": 5,
-   "engagement": 397,
+   "threads": 4,
+   "engagement": 610,
    "roles": [
     "frontend"
    ],
@@ -275,39 +261,9 @@
      "url": "https://leetcode.com/discuss/post/8646785/atlassian-sde-2-software-engineer-india-mr16h/",
      "source": "LeetCode",
      "createdAt": "2026-12-14T09:30:56.133527+00:00",
-     "upvotes": 75,
-     "comments": 57,
-     "views": 4303,
-     "roles": []
-    },
-    {
-     "title": "Atlassian SWE OA | 85LPA CTC | Camera Proctored ",
-     "url": "https://leetcode.com/discuss/post/8637728/atlassian-swe-oa-85lpa-ctc-camera-procto-bcy8/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-07T13:12:23.443637+00:00",
-     "upvotes": 3,
-     "comments": 2,
-     "views": 801,
-     "roles": []
-    },
-    {
-     "title": "Atlassian | P40 | P50 ",
-     "url": "https://leetcode.com/discuss/post/8649772/atlassian-p40-p50-by-anonymous_user-qirm/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-16T08:35:25.783061+00:00",
-     "upvotes": 2,
-     "comments": 2,
-     "views": 480,
-     "roles": []
-    },
-    {
-     "title": "Atlassian SWE (P40) | Interview Experience | Not moving forward (Values + AI-assisted round)",
-     "url": "https://leetcode.com/discuss/post/8651294/atlassian-senior-swe-p40-interview-exper-o4a1/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-17T09:59:03.259342+00:00",
-     "upvotes": 0,
-     "comments": 2,
-     "views": 398,
+     "upvotes": 130,
+     "comments": 75,
+     "views": 8524,
      "roles": []
     },
     {
@@ -316,28 +272,30 @@
      "source": "LeetCode",
      "createdAt": "2026-12-18T12:43:43.766488+00:00",
      "upvotes": 0,
-     "comments": 0,
-     "views": 109,
+     "comments": 4,
+     "views": 216,
      "roles": [
       "frontend"
      ]
-    }
-   ]
-  },
-  "Adobe": {
-   "group": "Big tech",
-   "threads": 1,
-   "engagement": 19,
-   "roles": [],
-   "top": [
+    },
     {
-     "title": "Adobe Interview Experience – CS1 (Java Backend)",
-     "url": "https://leetcode.com/discuss/post/8638146/adobe-interview-experience-cs1-java-back-di6h/",
+     "title": "Atlassian SWE (P40) | Interview Experience | Not moving forward (Values + AI-assisted round)",
+     "url": "https://leetcode.com/discuss/post/8651294/atlassian-senior-swe-p40-interview-exper-o4a1/",
      "source": "LeetCode",
-     "createdAt": "2026-12-07T20:24:05.659781+00:00",
-     "upvotes": 2,
-     "comments": 5,
-     "views": 541,
+     "createdAt": "2026-12-17T09:59:03.259342+00:00",
+     "upvotes": 0,
+     "comments": 3,
+     "views": 553,
+     "roles": []
+    },
+    {
+     "title": "Atlassian | P40 | P50 ",
+     "url": "https://leetcode.com/discuss/post/8649772/atlassian-p40-p50-by-anonymous_user-qirm/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-16T08:35:25.783061+00:00",
+     "upvotes": 0,
+     "comments": 3,
+     "views": 563,
      "roles": []
     }
    ]
@@ -345,7 +303,7 @@
   "LinkedIn": {
    "group": "Big tech",
    "threads": 4,
-   "engagement": 89,
+   "engagement": 108,
    "roles": [],
    "top": [
     {
@@ -353,9 +311,19 @@
      "url": "https://leetcode.com/discuss/post/8651443/interview-experience-linkedin-senior-sof-j893/",
      "source": "LeetCode",
      "createdAt": "2026-12-17T12:47:58.128278+00:00",
-     "upvotes": 6,
+     "upvotes": 7,
      "comments": 10,
-     "views": 648,
+     "views": 852,
+     "roles": []
+    },
+    {
+     "title": "LinkedIn Staff Software Engineer Interview Experience",
+     "url": "https://leetcode.com/discuss/post/8657166/linkedin-staff-software-engineer-intervi-2wmj/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-22T08:57:57.548112+00:00",
+     "upvotes": 4,
+     "comments": 4,
+     "views": 464,
      "roles": []
     },
     {
@@ -364,8 +332,8 @@
      "source": "LeetCode",
      "createdAt": "2026-12-14T08:23:22.114091+00:00",
      "upvotes": 3,
-     "comments": 4,
-     "views": 577,
+     "comments": 5,
+     "views": 635,
      "roles": []
     },
     {
@@ -374,18 +342,8 @@
      "source": "LeetCode",
      "createdAt": "2026-12-17T16:28:07.064456+00:00",
      "upvotes": 3,
-     "comments": 3,
-     "views": 295,
-     "roles": []
-    },
-    {
-     "title": "Need information about Linkedin Interviews ",
-     "url": "https://leetcode.com/discuss/post/8642715/need-information-about-linkedin-intervie-ykmn/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-11T05:41:53.755822+00:00",
-     "upvotes": 1,
      "comments": 4,
-     "views": 186,
+     "views": 407,
      "roles": []
     }
    ]
@@ -393,7 +351,7 @@
   "Salesforce": {
    "group": "Big tech",
    "threads": 2,
-   "engagement": 64,
+   "engagement": 59,
    "roles": [],
    "top": [
     {
@@ -401,19 +359,19 @@
      "url": "https://leetcode.com/discuss/post/8650310/salesforce-smts-senior-software-engineer-su62/",
      "source": "LeetCode",
      "createdAt": "2026-12-16T16:26:44.546444+00:00",
-     "upvotes": 6,
+     "upvotes": 8,
      "comments": 7,
-     "views": 1562,
+     "views": 2164,
      "roles": []
     },
     {
-     "title": "Salesforce interview process MTS",
-     "url": "https://leetcode.com/discuss/post/8635993/salesforce-interview-process-mts-by-anon-34xh/",
+     "title": "Salesforce interview experience",
+     "url": "https://leetcode.com/discuss/post/8656618/salesforce-interview-experience-by-anony-7c0i/",
      "source": "LeetCode",
-     "createdAt": "2026-12-06T02:55:24.792192+00:00",
-     "upvotes": 4,
+     "createdAt": "2026-12-21T22:37:37.258833+00:00",
+     "upvotes": 0,
      "comments": 4,
-     "views": 844,
+     "views": 417,
      "roles": []
     }
    ]
@@ -421,7 +379,7 @@
   "Oracle": {
    "group": "Big tech",
    "threads": 4,
-   "engagement": 83,
+   "engagement": 73,
    "roles": [],
    "top": [
     {
@@ -430,18 +388,8 @@
      "source": "LeetCode",
      "createdAt": "2026-12-13T04:35:35.656047+00:00",
      "upvotes": 3,
-     "comments": 4,
-     "views": 1908,
-     "roles": []
-    },
-    {
-     "title": "Oracle (IC3 – SMTS) interview experience",
-     "url": "https://leetcode.com/discuss/post/8642941/oracle-ic3-smts-interview-experience-by-zo4lp/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-11T08:38:37.805351+00:00",
-     "upvotes": 6,
-     "comments": 1,
-     "views": 1237,
+     "comments": 5,
+     "views": 2125,
      "roles": []
     },
     {
@@ -449,9 +397,9 @@
      "url": "https://leetcode.com/discuss/post/8650291/oracle-oci-smts-observability-oci-comput-ze2y/",
      "source": "LeetCode",
      "createdAt": "2026-12-16T16:18:11.457216+00:00",
-     "upvotes": 5,
-     "comments": 1,
-     "views": 336,
+     "upvotes": 6,
+     "comments": 2,
+     "views": 405,
      "roles": []
     },
     {
@@ -461,79 +409,35 @@
      "createdAt": "2026-12-14T07:09:45.349452+00:00",
      "upvotes": 3,
      "comments": 0,
-     "views": 466,
+     "views": 522,
+     "roles": []
+    },
+    {
+     "title": "Oracle Interview",
+     "url": "https://leetcode.com/discuss/post/8656045/oracle-interview-by-anonymous_user-fwis/",
+     "source": "LeetCode",
+     "createdAt": "2026-12-21T11:15:39.677143+00:00",
+     "upvotes": 2,
+     "comments": 0,
+     "views": 288,
      "roles": []
     }
    ]
   },
-  "Intuit": {
-   "group": "Big tech",
+  "Anthropic": {
+   "group": "AI & FDE",
    "threads": 1,
-   "engagement": 16,
+   "engagement": 11,
    "roles": [],
    "top": [
     {
-     "title": "Upcoming Intuit interview - Sr. Staff Engineer - 75 minutes screening round || Bay area",
-     "url": "https://leetcode.com/discuss/post/8636898/upcoming-intuit-interview-sr-staff-engin-28x1/",
+     "title": "SWE Anthropic [Dublin]",
+     "url": "https://leetcode.com/discuss/post/8661788/swe-anthropic-dublin-by-rishmeh19-vwql/",
      "source": "LeetCode",
-     "createdAt": "2026-12-06T20:25:24.847326+00:00",
-     "upvotes": 3,
-     "comments": 2,
-     "views": 613,
-     "roles": []
-    }
-   ]
-  },
-  "Zomato / Eternal": {
-   "group": "India product",
-   "threads": 1,
-   "engagement": 30,
-   "roles": [],
-   "top": [
-    {
-     "title": "Zomato (Eternal) SDE Internship Interview Experience (Off-Campus) – Selected",
-     "url": "https://leetcode.com/discuss/post/8644390/zomato-eternal-sde-internship-interview-u189m/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-12T11:44:54.969049+00:00",
-     "upvotes": 5,
-     "comments": 6,
-     "views": 556,
-     "roles": []
-    }
-   ]
-  },
-  "Meesho": {
-   "group": "India product",
-   "threads": 1,
-   "engagement": 91,
-   "roles": [],
-   "top": [
-    {
-     "title": "Meesho SDE-2 Compensation Breakdown | Backend | ₹41 LPA | 4+ YOE",
-     "url": "https://leetcode.com/discuss/post/8637403/meesho-sde-2-compensation-breakdown-back-is6q/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-07T07:34:27.955527+00:00",
-     "upvotes": 14,
-     "comments": 15,
-     "views": 3833,
-     "roles": []
-    }
-   ]
-  },
-  "Myntra": {
-   "group": "India product",
-   "threads": 1,
-   "engagement": 10,
-   "roles": [],
-   "top": [
-    {
-     "title": "Myntra interview SSE backend",
-     "url": "https://leetcode.com/discuss/post/8640583/myntra-interview-sse-backend-by-anonymou-bhff/",
-     "source": "LeetCode",
-     "createdAt": "2026-12-09T14:32:16.129749+00:00",
-     "upvotes": 0,
-     "comments": 4,
-     "views": 300,
+     "createdAt": "2026-12-26T05:00:20.008775+00:00",
+     "upvotes": 2,
+     "comments": 1,
+     "views": 523,
      "roles": []
     }
    ]
@@ -541,7 +445,7 @@
   "Groww": {
    "group": "India product",
    "threads": 1,
-   "engagement": 46,
+   "engagement": 49,
    "roles": [],
    "top": [
     {
@@ -549,9 +453,9 @@
      "url": "https://leetcode.com/discuss/post/8645080/groww-sde-2-interview-experience-3-yoe-b-bg9s/",
      "source": "LeetCode",
      "createdAt": "2026-12-13T03:12:41.774343+00:00",
-     "upvotes": 10,
+     "upvotes": 11,
      "comments": 6,
-     "views": 705,
+     "views": 776,
      "roles": []
     }
    ]
@@ -559,7 +463,7 @@
   "Zoho": {
    "group": "India product",
    "threads": 1,
-   "engagement": 7,
+   "engagement": 9,
    "roles": [],
    "top": [
     {
@@ -568,8 +472,8 @@
      "source": "LeetCode",
      "createdAt": "2026-12-16T09:50:56.431873+00:00",
      "upvotes": 0,
-     "comments": 3,
-     "views": 249,
+     "comments": 4,
+     "views": 280,
      "roles": []
     }
    ]
