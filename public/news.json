@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-28T02:28:30.271Z",
+ "generatedAt": "2026-12-29T04:28:48.712Z",
  "days": {
+  "2026-12-29": [
+   {
+    "id": "2026-12-29-1",
+    "title": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "discussUrl": "https://news.ycombinator.com/item?id=51086611",
+    "source": "Hacker News",
+    "points": 1911,
+    "comments": 554,
+    "publishedAt": "2026-12-28T12:36:17Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-29-2",
+    "title": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51093837",
+    "source": "Hacker News",
+    "points": 1415,
+    "comments": 313,
+    "publishedAt": "2026-12-28T20:36:07Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-29-3",
+    "title": "Check if Claude Desktop's hidden device check ran on your computer",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "discussUrl": "https://news.ycombinator.com/item?id=51093851",
+    "source": "Hacker News",
+    "points": 785,
+    "comments": 281,
+    "publishedAt": "2026-12-28T20:36:56Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-29-4",
+    "title": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "discussUrl": "https://news.ycombinator.com/item?id=51090336",
+    "source": "Hacker News",
+    "points": 716,
+    "comments": 120,
+    "publishedAt": "2026-12-28T16:52:49Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-29-5",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51093501",
+    "source": "Hacker News",
+    "points": 690,
+    "comments": 333,
+    "publishedAt": "2026-12-28T20:16:25Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-29-6",
+    "title": "Insecure RSA Keys in China's Passport-issuing certificates",
+    "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+    "discussUrl": "https://lobste.rs/s/tkka8h/insecure_rsa_keys_china_s_passport",
+    "source": "Lobsters",
+    "points": 82,
+    "comments": 15,
+    "publishedAt": "2026-12-28T05:08:43.931-06:00",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-29-7",
+    "title": "OpenSSH 10.7",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51087429",
+    "source": "Hacker News",
+    "points": 539,
+    "comments": 146,
+    "publishedAt": "2026-12-28T13:41:43Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-29-11",
+    "title": "NetHack 5.0.1",
+    "url": "https://www.nethack.org/common/index.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51084462",
+    "source": "Hacker News",
+    "points": 223,
+    "comments": 66,
+    "publishedAt": "2026-12-28T09:21:31Z",
+    "category": "dev"
+   }
+  ],
   "2026-12-28": [
    {
     "id": "2026-12-28-1",
@@ -1146,96 +1236,6 @@
     "points": 257,
     "comments": 43,
     "publishedAt": "2026-12-15T15:31:05Z",
-    "category": "dev"
-   }
-  ],
-  "2026-12-15": [
-   {
-    "id": "2026-12-15-1",
-    "title": "Skydive",
-    "url": "https://openai.com/index/meet-skydive/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50895017",
-    "source": "Hacker News",
-    "points": 1587,
-    "comments": 1358,
-    "publishedAt": "2026-12-14T19:02:44Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-15-2",
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50899404",
-    "source": "Hacker News",
-    "points": 804,
-    "comments": 377,
-    "publishedAt": "2026-12-15T00:41:50Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-15-3",
-    "title": "Let's Code Like It's 1995",
-    "url": "https://www.htmhell.dev/adventcalendar/2026/11/",
-    "discussUrl": "https://lobste.rs/s/emrmni/let_s_code_like_it_s_1995",
-    "source": "Lobsters",
-    "points": 81,
-    "comments": 28,
-    "publishedAt": "2026-12-14T07:15:01.858-06:00",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-15-4",
-    "title": "Gemini Agent",
-    "url": "https://gemini.google/overview/agent/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50893169",
-    "source": "Hacker News",
-    "points": 599,
-    "comments": 296,
-    "publishedAt": "2026-12-14T17:12:31Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-15-5",
-    "title": "A Language For Nobody",
-    "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-    "discussUrl": "https://lobste.rs/s/byrvks/language_for_nobody",
-    "source": "Lobsters",
-    "points": 63,
-    "comments": 19,
-    "publishedAt": "2026-12-14T00:21:04.264-06:00",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-15-6",
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "url": "https://github.com/ds-kimi/keytremor",
-    "discussUrl": "https://news.ycombinator.com/item?id=50896804",
-    "source": "Hacker News",
-    "points": 426,
-    "comments": 137,
-    "publishedAt": "2026-12-14T20:43:21Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-15-7",
-    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-    "url": "https://huggingface.co/papers/2612.21728",
-    "discussUrl": "https://huggingface.co/papers/2612.21728",
-    "source": "HF Papers",
-    "points": 42,
-    "comments": 1,
-    "publishedAt": "2026-12-13T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-15-9",
-    "title": "Principles of Loop Engineering",
-    "url": "https://jonathannen.com/principles-of-loop-engineering/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50903585",
-    "source": "Hacker News",
-    "points": 321,
-    "comments": 192,
-    "publishedAt": "2026-12-15T11:35:41Z",
     "category": "dev"
    }
   ]
