@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-29T04:28:48.712Z",
+ "generatedAt": "2026-12-30T03:06:15.554Z",
  "days": {
+  "2026-12-30": [
+   {
+    "id": "2026-12-30-1",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51104011",
+    "source": "Hacker News",
+    "points": 1562,
+    "comments": 781,
+    "publishedAt": "2026-12-29T14:16:35Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-30-2",
+    "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "discussUrl": "https://news.ycombinator.com/item?id=51104148",
+    "source": "Hacker News",
+    "points": 912,
+    "comments": 408,
+    "publishedAt": "2026-12-29T14:26:54Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-30-3",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51102198",
+    "source": "Hacker News",
+    "points": 698,
+    "comments": 395,
+    "publishedAt": "2026-12-29T11:37:46Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-30-4",
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "url": "https://huggingface.co/papers/2612.44721",
+    "discussUrl": "https://huggingface.co/papers/2612.44721",
+    "source": "HF Papers",
+    "points": 66,
+    "comments": 1,
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-30-5",
+    "title": "Why Anthropic is a bad company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "discussUrl": "https://news.ycombinator.com/item?id=51107845",
+    "source": "Hacker News",
+    "points": 645,
+    "comments": 289,
+    "publishedAt": "2026-12-29T18:35:08Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-30-10",
+    "title": "1700 rave tapes uploaded to the Internet Archive",
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51104263",
+    "source": "Hacker News",
+    "points": 385,
+    "comments": 125,
+    "publishedAt": "2026-12-29T14:34:50Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-30-11",
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "url": "https://huggingface.co/papers/2612.45387",
+    "discussUrl": "https://huggingface.co/papers/2612.45387",
+    "source": "HF Papers",
+    "points": 33,
+    "comments": 2,
+    "publishedAt": "2026-12-27T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-30-12",
+    "title": "Times the US military tried to shoot down the planet Venus",
+    "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51101836",
+    "source": "Hacker News",
+    "points": 327,
+    "comments": 70,
+    "publishedAt": "2026-12-29T10:54:19Z",
+    "category": "dev"
+   }
+  ],
   "2026-12-29": [
    {
     "id": "2026-12-29-1",
@@ -1146,96 +1236,6 @@
     "points": 350,
     "comments": 98,
     "publishedAt": "2026-12-16T19:19:40Z",
-    "category": "dev"
-   }
-  ],
-  "2026-12-16": [
-   {
-    "id": "2026-12-16-1",
-    "title": "Researcher releases iOS zero-day after no response from Apple",
-    "url": "https://github.com/lostfnm/hotd0g",
-    "discussUrl": "https://news.ycombinator.com/item?id=50906571",
-    "source": "Hacker News",
-    "points": 2184,
-    "comments": 1086,
-    "publishedAt": "2026-12-15T16:03:32Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-16-2",
-    "title": "360°-JEPA: Latent Prediction Is All You Need",
-    "url": "https://huggingface.co/papers/2612.22573",
-    "discussUrl": "https://huggingface.co/papers/2612.22573",
-    "source": "HF Papers",
-    "points": 124,
-    "comments": 1,
-    "publishedAt": "2026-12-13T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-16-3",
-    "title": "OpenPilot 1.0",
-    "url": "https://blog.comma.ai/openpilot1.0/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50909348",
-    "source": "Hacker News",
-    "points": 865,
-    "comments": 310,
-    "publishedAt": "2026-12-15T19:14:36Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-16-4",
-    "title": "Principles of Loop Engineering",
-    "url": "https://jonathannen.com/principles-of-loop-engineering/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50903585",
-    "source": "Hacker News",
-    "points": 561,
-    "comments": 380,
-    "publishedAt": "2026-12-15T11:35:41Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-16-5",
-    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-    "url": "https://huggingface.co/papers/2612.22951",
-    "discussUrl": "https://huggingface.co/papers/2612.22951",
-    "source": "HF Papers",
-    "points": 52,
-    "comments": 2,
-    "publishedAt": "2026-12-13T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-16-6",
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "discussUrl": "https://news.ycombinator.com/item?id=50905666",
-    "source": "Hacker News",
-    "points": 437,
-    "comments": 153,
-    "publishedAt": "2026-12-15T14:53:47Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-16-7",
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50911482",
-    "source": "Hacker News",
-    "points": 423,
-    "comments": 121,
-    "publishedAt": "2026-12-15T22:07:20Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-16-8",
-    "title": "ZRuby: A Ruby Implementation in Zig",
-    "url": "https://github.com/tenderlove/zruby",
-    "discussUrl": "https://news.ycombinator.com/item?id=50906148",
-    "source": "Hacker News",
-    "points": 257,
-    "comments": 43,
-    "publishedAt": "2026-12-15T15:31:05Z",
     "category": "dev"
    }
   ]
