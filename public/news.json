@@ -1,6 +1,96 @@
 {
- "generatedAt": "2026-12-30T03:06:15.554Z",
+ "generatedAt": "2026-12-31T03:12:13.524Z",
  "days": {
+  "2026-12-31": [
+   {
+    "id": "2026-12-31-1",
+    "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+    "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+    "discussUrl": "https://news.ycombinator.com/item?id=51114459",
+    "source": "Hacker News",
+    "points": 1375,
+    "comments": 587,
+    "publishedAt": "2026-12-30T04:39:27Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-31-2",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51120884",
+    "source": "Hacker News",
+    "points": 790,
+    "comments": 171,
+    "publishedAt": "2026-12-30T16:38:29Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-31-3",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51121955",
+    "source": "Hacker News",
+    "points": 465,
+    "comments": 393,
+    "publishedAt": "2026-12-30T18:09:34Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-31-4",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "discussUrl": "https://news.ycombinator.com/item?id=51120843",
+    "source": "Hacker News",
+    "points": 425,
+    "comments": 135,
+    "publishedAt": "2026-12-30T16:34:35Z",
+    "category": "ai"
+   },
+   {
+    "id": "2026-12-31-6",
+    "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "url": "https://huggingface.co/papers/2612.43893",
+    "discussUrl": "https://huggingface.co/papers/2612.43893",
+    "source": "HF Papers",
+    "points": 36,
+    "comments": 2,
+    "publishedAt": "2026-12-28T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2026-12-31-7",
+    "title": "RSS is the modern web at a more sensible pace",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "discussUrl": "https://news.ycombinator.com/item?id=51123718",
+    "source": "Hacker News",
+    "points": 341,
+    "comments": 131,
+    "publishedAt": "2026-12-30T20:12:23Z",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-31-9",
+    "title": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "discussUrl": "https://lobste.rs/s/hmqabp/why_i_love_julia",
+    "source": "Lobsters",
+    "points": 27,
+    "comments": 22,
+    "publishedAt": "2026-12-30T02:26:57.129-06:00",
+    "category": "dev"
+   },
+   {
+    "id": "2026-12-31-10",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+    "url": "https://huggingface.co/papers/2612.47147",
+    "discussUrl": "https://huggingface.co/papers/2612.47147",
+    "source": "HF Papers",
+    "points": 21,
+    "comments": 4,
+    "publishedAt": "2026-12-28T19:00:00.000Z",
+    "category": "research"
+   }
+  ],
   "2026-12-30": [
    {
     "id": "2026-12-30-1",
@@ -1146,96 +1236,6 @@
     "points": 47,
     "comments": 20,
     "publishedAt": "2026-12-16T16:54:22.639-06:00",
-    "category": "dev"
-   }
-  ],
-  "2026-12-17": [
-   {
-    "id": "2026-12-17-1",
-    "title": "I don't want your goddamn Claude output",
-    "url": "https://news.ycombinator.com/item?id=50927814",
-    "discussUrl": "https://news.ycombinator.com/item?id=50927814",
-    "source": "Hacker News",
-    "points": 1020,
-    "comments": 465,
-    "publishedAt": "2026-12-16T23:28:40Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-17-2",
-    "title": "Gemini Titanium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50921547",
-    "source": "Hacker News",
-    "points": 647,
-    "comments": 306,
-    "publishedAt": "2026-12-16T16:03:28Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-17-3",
-    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50921426",
-    "source": "Hacker News",
-    "points": 564,
-    "comments": 225,
-    "publishedAt": "2026-12-16T15:54:59Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-17-4",
-    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50917761",
-    "source": "Hacker News",
-    "points": 560,
-    "comments": 339,
-    "publishedAt": "2026-12-16T11:02:32Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-17-6",
-    "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
-    "url": "https://cloud-lab-lovis.vercel.app",
-    "discussUrl": "https://news.ycombinator.com/item?id=50917360",
-    "source": "Hacker News",
-    "points": 447,
-    "comments": 86,
-    "publishedAt": "2026-12-16T10:14:21Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-17-9",
-    "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-    "url": "https://huggingface.co/papers/2612.11004",
-    "discussUrl": "https://huggingface.co/papers/2612.11004",
-    "source": "HF Papers",
-    "points": 41,
-    "comments": 2,
-    "publishedAt": "2026-12-14T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-17-11",
-    "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-    "url": "https://huggingface.co/papers/2612.24800",
-    "discussUrl": "https://huggingface.co/papers/2612.24800",
-    "source": "HF Papers",
-    "points": 36,
-    "comments": 4,
-    "publishedAt": "2026-12-14T19:00:00.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-17-12",
-    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50924548",
-    "source": "Hacker News",
-    "points": 350,
-    "comments": 98,
-    "publishedAt": "2026-12-16T19:19:40Z",
     "category": "dev"
    }
   ]
