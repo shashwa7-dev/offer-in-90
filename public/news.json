@@ -1,6 +1,96 @@
 {
- "generatedAt": "2027-01-01T03:21:39.807Z",
+ "generatedAt": "2027-01-02T02:58:23.502Z",
  "days": {
+  "2027-01-02": [
+   {
+    "id": "2027-01-02-1",
+    "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+    "url": "https://github.com/openai/codex/issues/71902",
+    "discussUrl": "https://news.ycombinator.com/item?id=51143884",
+    "source": "Hacker News",
+    "points": 972,
+    "comments": 2,
+    "publishedAt": "2027-01-01T07:21:10Z",
+    "category": "ai"
+   },
+   {
+    "id": "2027-01-02-2",
+    "title": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51148915",
+    "source": "Hacker News",
+    "points": 706,
+    "comments": 236,
+    "publishedAt": "2027-01-01T17:06:58Z",
+    "category": "dev"
+   },
+   {
+    "id": "2027-01-02-3",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51147543",
+    "source": "Hacker News",
+    "points": 436,
+    "comments": 387,
+    "publishedAt": "2027-01-01T15:04:49Z",
+    "category": "ai"
+   },
+   {
+    "id": "2027-01-02-4",
+    "title": "Tell HN: You can't ever change your Anthropic email",
+    "url": "https://news.ycombinator.com/item?id=51145835",
+    "discussUrl": "https://news.ycombinator.com/item?id=51145835",
+    "source": "Hacker News",
+    "points": 419,
+    "comments": 280,
+    "publishedAt": "2027-01-01T12:02:37Z",
+    "category": "ai"
+   },
+   {
+    "id": "2027-01-02-5",
+    "title": "Agents Don’t Hallucinate",
+    "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+    "discussUrl": "https://lobste.rs/s/y8xygr/agents_don_t_hallucinate",
+    "source": "Lobsters",
+    "points": 52,
+    "comments": 25,
+    "publishedAt": "2027-01-01T09:22:21.831-06:00",
+    "category": "ai"
+   },
+   {
+    "id": "2027-01-02-7",
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "url": "https://huggingface.co/papers/2612.51192",
+    "discussUrl": "https://huggingface.co/papers/2612.51192",
+    "source": "HF Papers",
+    "points": 36,
+    "comments": 3,
+    "publishedAt": "2026-12-30T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2027-01-02-9",
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "url": "https://huggingface.co/papers/2612.49973",
+    "discussUrl": "https://huggingface.co/papers/2612.49973",
+    "source": "HF Papers",
+    "points": 27,
+    "comments": 2,
+    "publishedAt": "2026-12-30T19:00:00.000Z",
+    "category": "research"
+   },
+   {
+    "id": "2027-01-02-12",
+    "title": "Welp, my thesis problem is probably solved now",
+    "url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "discussUrl": "https://news.ycombinator.com/item?id=51144680",
+    "source": "Hacker News",
+    "points": 212,
+    "comments": 184,
+    "publishedAt": "2027-01-01T09:35:36Z",
+    "category": "dev"
+   }
+  ],
   "2027-01-01": [
    {
     "id": "2027-01-01-1",
@@ -1147,96 +1237,6 @@
     "comments": 16,
     "publishedAt": "2026-12-19T11:56:52.295-06:00",
     "category": "dev"
-   }
-  ],
-  "2026-12-19": [
-   {
-    "id": "2026-12-19-1",
-    "title": "Magnolia, a free post-quantum CA operated in Europe",
-    "url": "https://blog.magnolia-ca.eu/hello/",
-    "discussUrl": "https://lobste.rs/s/bkiyn5/magnolia_free_post_quantum_ca_operated",
-    "source": "Lobsters",
-    "points": 199,
-    "comments": 25,
-    "publishedAt": "2026-12-17T14:21:14.363-06:00",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-19-2",
-    "title": "Anna's Archive Torrent Swarm Triage",
-    "url": "https://project-elyx.github.io/ATor/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50955002",
-    "source": "Hacker News",
-    "points": 874,
-    "comments": 277,
-    "publishedAt": "2026-12-18T18:06:01Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-19-3",
-    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-    "url": "https://huggingface.co/papers/2612.28817",
-    "discussUrl": "https://huggingface.co/papers/2612.28817",
-    "source": "HF Papers",
-    "points": 69,
-    "comments": 1,
-    "publishedAt": "2026-12-17T09:40:56.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-19-4",
-    "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-    "url": "https://github.com/jonathanmuller/NoModem",
-    "discussUrl": "https://news.ycombinator.com/item?id=50947421",
-    "source": "Hacker News",
-    "points": 663,
-    "comments": 178,
-    "publishedAt": "2026-12-18T05:40:48Z",
-    "category": "dev"
-   },
-   {
-    "id": "2026-12-19-5",
-    "title": "Gemini Helium",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50953587",
-    "source": "Hacker News",
-    "points": 613,
-    "comments": 486,
-    "publishedAt": "2026-12-18T16:33:12Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-19-6",
-    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-    "url": "https://huggingface.co/papers/2612.29160",
-    "discussUrl": "https://huggingface.co/papers/2612.29160",
-    "source": "HF Papers",
-    "points": 61,
-    "comments": 1,
-    "publishedAt": "2026-12-17T12:08:15.000Z",
-    "category": "research"
-   },
-   {
-    "id": "2026-12-19-7",
-    "title": "Anthropic's Rattle Language",
-    "url": "https://github.com/anthropics/rattle",
-    "discussUrl": "https://news.ycombinator.com/item?id=50953345",
-    "source": "Hacker News",
-    "points": 574,
-    "comments": 356,
-    "publishedAt": "2026-12-18T16:15:01Z",
-    "category": "ai"
-   },
-   {
-    "id": "2026-12-19-8",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
-    "url": "https://hamel.dev/blog/posts/benchmarks/",
-    "discussUrl": "https://news.ycombinator.com/item?id=50948647",
-    "source": "Hacker News",
-    "points": 483,
-    "comments": 175,
-    "publishedAt": "2026-12-18T08:44:07Z",
-    "category": "ai"
    }
   ]
  }
